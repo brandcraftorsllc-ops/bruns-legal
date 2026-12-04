@@ -237,7 +237,6 @@
   transition: border-color 200ms var(--ease), color 200ms var(--ease), background-color 200ms var(--ease);
 }
 .slideshow__btn:hover { border-color: hsl(var(--brass)); color: hsl(var(--brass)); }
-.slideshow__btn--pause { margin-left: auto; }
 .slideshow__dots { display: flex; align-items: center; justify-content: center; flex: 1; gap: 0.25rem; }
 .slideshow__dot { position: relative; height: 1.75rem; width: 1.5rem; }
 .slideshow__dot::before {

@@ -80,8 +80,11 @@ const a0 = await active();
 await p.click('button[aria-label="Next slide"]'); await p.waitForTimeout(200);
 const a1 = await active();
 check(a0 !== a1, `slideshow next ${a0} -> ${a1}`);
-await p.click('button[aria-label="Pause slideshow"]');
-check((await p.getAttribute('.slideshow__viewport', 'aria-live')) === 'polite', 'paused -> aria-live polite');
+check((await p.$$('button[aria-label="Pause slideshow"]')).length === 0, 'no pause button');
+await p.locator('.slideshow__viewport').hover();
+const h0 = await active();
+await p.waitForTimeout(5600);
+check((await active()) !== h0, 'slideshow keeps auto-playing while hovered');
 // links resolve
 const hrefs = new Set();
 for (const path of ['/', '/about']) {

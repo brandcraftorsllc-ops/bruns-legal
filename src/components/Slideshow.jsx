@@ -6,18 +6,18 @@ import usePrefersReducedMotion from '../hooks/usePrefersReducedMotion';
 const INTERVAL = 5000;
 
 // Auto-playing cross-fade slideshow with captions.
-// - Pauses while hovered or focused, and via the pause button.
-// - aria-live is "off" while auto-playing and "polite" once paused/manual.
-// - Reduced motion: no autoplay and no cross-fade.
+// - Always plays (client request: no pause button, keeps running on hover).
+//   It only waits while a keyboard user is focused inside it.
+// - aria-live is "off" while auto-playing and "polite" while waiting.
+// - Reduced motion: slides still change, but switch instantly (no cross-fade).
 // - Swipe left/right on touch screens; ArrowLeft/ArrowRight when focused.
 export default function Slideshow({ slides, label }) {
   const reduced = usePrefersReducedMotion();
   const [index, setIndex] = useState(0);
-  const [playing, setPlaying] = useState(true); // user setting
-  const [hold, setHold] = useState(false); // hover / focus
+  const [hold, setHold] = useState(false); // keyboard focus inside
   const touch = useRef(null);
   const n = slides.length;
-  const autoplay = playing && !hold && !reduced;
+  const autoplay = !hold;
 
   const go = useCallback((i) => setIndex(((i % n) + n) % n), [n]);
 
@@ -45,9 +45,7 @@ export default function Slideshow({ slides, label }) {
       role="region"
       aria-roledescription="carousel"
       aria-label={label}
-      onMouseEnter={() => setHold(true)}
-      onMouseLeave={() => setHold(false)}
-      onFocus={() => setHold(true)}
+      onFocus={(e) => e.target.matches(':focus-visible') && setHold(true)}
       onBlur={(e) => !e.currentTarget.contains(e.relatedTarget) && setHold(false)}
       onKeyDown={onKey}
       onTouchStart={onTouchStart}
@@ -92,17 +90,6 @@ export default function Slideshow({ slides, label }) {
         <button type="button" className="slideshow__btn" onClick={() => go(index + 1)} aria-label="Next slide">
           <Icon name="chevronRight" size={16} strokeWidth={2} />
         </button>
-        {!reduced && (
-          <button
-            type="button"
-            className="slideshow__btn slideshow__btn--pause"
-            onClick={() => setPlaying((v) => !v)}
-            aria-label={playing ? 'Pause slideshow' : 'Play slideshow'}
-            aria-pressed={!playing}
-          >
-            <Icon name={playing ? 'pause' : 'play'} size={14} strokeWidth={1.8} />
-          </button>
-        )}
       </div>
     </div>
   );
