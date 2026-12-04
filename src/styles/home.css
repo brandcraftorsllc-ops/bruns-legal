@@ -184,8 +184,10 @@
   .hwy-intro__copy { padding-top: 0.5rem; }
 }
 .hwy-figure { margin-top: 3rem; overflow: hidden; border-radius: 1rem; border: 1px solid hsl(var(--navy) / 0.1); }
-.hwy-figure__img { display: block; height: 220px; width: 100%; object-fit: cover; }
-@media (min-width: 768px) { .hwy-figure__img { height: 340px; } }
+/* Phones: fixed height, cropped to keep the officer and the man centred.
+   Tablet and up: the whole image at its own shape (1600×745), so nothing is cut. */
+.hwy-figure__img { display: block; height: 260px; width: 100%; object-fit: cover; object-position: 50% 30%; }
+@media (min-width: 768px) { .hwy-figure__img { height: auto; aspect-ratio: 1600 / 745; } }
 .route-card { margin-top: 2.5rem; border-radius: 1rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); padding: 1.5rem; }
 @media (min-width: 768px) { .route-card { padding: 2rem; } }
 .route-card__head { display: flex; align-items: center; gap: 0.75rem; }

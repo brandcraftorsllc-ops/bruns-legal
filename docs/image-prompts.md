@@ -14,12 +14,14 @@ Every prompt already ends with the shared quality line:
 
 ## Current status
 
-All 17 slots now hold real photos as stand-ins. They are not the generated images described below.
-To swap in a generated image, save it with the same filename.
+All 17 slots hold real images. To swap any of them for a new generated image, save it with the same filename.
+
+**Generated image supplied by the client:** `highway-59-arrest.jpg` (1600×745; original kept in
+`reference/assets/images/client/highway-59-arrest-original.png`). On tablet and desktop it is shown uncropped at its own
+shape, so a replacement should keep roughly the same 2.15:1 proportions.
 
 **From the original site's own photos:** `practice-family-law`, `practice-dui-defense`, `practice-preliminary-hearings`,
-`highway-59-arrest` (the original Highway 59 patrol photo; no handcuffing scene yet), `about-hero-bay`, and the four
-`community-*` images.
+`about-hero-bay`, and the four `community-*` images.
 
 **Stock photos, free under the [Unsplash License](https://unsplash.com/license)** (commercial use, no attribution required):
 
@@ -34,7 +36,7 @@ To swap in a generated image, save it with the same filename.
 | `personal-injury-bg.jpg` | https://unsplash.com/photos/ZzkNkbUxFMc |
 | `wills-probate-bg.jpg` | https://unsplash.com/photos/wkfZyteTMOA |
 
-Weakest stand-ins, worth replacing first: `highway-59-arrest` (no arrest shown), `practice-domestic-violence` (UK police car),
+Weakest stand-ins, worth replacing first: `practice-domestic-violence` (UK police car),
 `personal-injury-bg` (chiropractic treatment, not an attorney meeting).
 
 ---
