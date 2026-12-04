@@ -12,6 +12,16 @@ The portrait `public/images/james-burns.jpg` is the client's photo. Do not regen
 Every prompt already ends with the shared quality line:
 > Realistic, high quality photograph, natural lighting. No text, no logos, no watermarks, no distorted hands or faces, no military themes.
 
+## Current status
+
+**Filled with the site's own photos** (from the original site; replace with a generated image any time, same filename):
+`practice-family-law.jpg`, `practice-dui-defense.jpg`, `practice-preliminary-hearings.jpg`, `about-hero-bay.jpg`,
+`community-fairhope-pier.jpg`, `community-mobile-bay-marina.jpg`, `community-pines-cornfields.jpg`, `community-gulf-shores-beach.jpg`.
+
+**Still navy placeholders, needing a generated image:**
+`practice-divorce.jpg`, `practice-drug-charges.jpg`, `practice-battery.jpg`, `practice-domestic-violence.jpg`,
+`expect-signing.jpg`, `family-law-couple.jpg`, `highway-59-arrest.jpg`, `personal-injury-bg.jpg`, `wills-probate-bg.jpg`.
+
 ---
 
 ## Homepage: Practice Areas cards
