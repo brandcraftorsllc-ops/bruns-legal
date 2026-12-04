@@ -14,13 +14,28 @@ Every prompt already ends with the shared quality line:
 
 ## Current status
 
-**Filled with the site's own photos** (from the original site; replace with a generated image any time, same filename):
-`practice-family-law.jpg`, `practice-dui-defense.jpg`, `practice-preliminary-hearings.jpg`, `about-hero-bay.jpg`,
-`community-fairhope-pier.jpg`, `community-mobile-bay-marina.jpg`, `community-pines-cornfields.jpg`, `community-gulf-shores-beach.jpg`.
+All 17 slots now hold real photos as stand-ins. They are not the generated images described below.
+To swap in a generated image, save it with the same filename.
 
-**Still navy placeholders, needing a generated image:**
-`practice-divorce.jpg`, `practice-drug-charges.jpg`, `practice-battery.jpg`, `practice-domestic-violence.jpg`,
-`expect-signing.jpg`, `family-law-couple.jpg`, `highway-59-arrest.jpg`, `personal-injury-bg.jpg`, `wills-probate-bg.jpg`.
+**From the original site's own photos:** `practice-family-law`, `practice-dui-defense`, `practice-preliminary-hearings`,
+`highway-59-arrest` (the original Highway 59 patrol photo; no handcuffing scene yet), `about-hero-bay`, and the four
+`community-*` images.
+
+**Stock photos, free under the [Unsplash License](https://unsplash.com/license)** (commercial use, no attribution required):
+
+| File | Unsplash photo |
+|---|---|
+| `practice-divorce.jpg` | https://unsplash.com/photos/NA5bxbiLr7o |
+| `family-law-couple.jpg` | https://unsplash.com/photos/WjdOM6wfwoE |
+| `practice-drug-charges.jpg` | https://unsplash.com/photos/6sl88x150Xs |
+| `practice-battery.jpg` | https://unsplash.com/photos/xQydhL4LmlA |
+| `practice-domestic-violence.jpg` | https://unsplash.com/photos/RvQXmPpjPaU |
+| `expect-signing.jpg` | https://unsplash.com/photos/Iz0Q3qtqvjU |
+| `personal-injury-bg.jpg` | https://unsplash.com/photos/ZzkNkbUxFMc |
+| `wills-probate-bg.jpg` | https://unsplash.com/photos/wkfZyteTMOA |
+
+Weakest stand-ins, worth replacing first: `highway-59-arrest` (no arrest shown), `practice-domestic-violence` (UK police car),
+`personal-injury-bg` (chiropractic treatment, not an attorney meeting).
 
 ---
 
