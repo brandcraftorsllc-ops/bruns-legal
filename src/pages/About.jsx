@@ -8,7 +8,7 @@ import Seo from '../components/Seo';
 import { aboutSeo } from '../data/pages';
 import { siteConfig } from '../data/site';
 import { aboutHelpGroups } from '../data/navigation';
-import { approach, careerFacts, communityImages, educationAdmissions, PLACEHOLDER } from '../data/about';
+import { approach, careerFacts, communityImages, educationAdmissions } from '../data/about';
 
 export default function About() {
   return (
@@ -131,7 +131,11 @@ export default function About() {
                 {educationAdmissions.map((e) => (
                   <div key={e.label} className="edu-card__row">
                     <dt>{e.label}</dt>
-                    <dd className={e.value === PLACEHOLDER ? 'is-placeholder' : undefined}>{e.value}</dd>
+                    <dd>
+                      {e.value.map((line) => (
+                        <span key={line} className="edu-card__line">{line}</span>
+                      ))}
+                    </dd>
                   </div>
                 ))}
               </dl>

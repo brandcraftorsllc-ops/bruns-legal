@@ -31,14 +31,12 @@ export const approach = [
   },
 ];
 
-// TODO: replace each "[To be added]" with James Burns's real education and admissions.
-// Do not publish anything here that has not been confirmed by the client.
-export const PLACEHOLDER = '[To be added]';
+// Source: James M. Burns, Esq. bio, https://pensacoladefenselawyer.com/james-m-burns-esq
 export const educationAdmissions = [
-  { label: 'Law School', value: PLACEHOLDER },
-  { label: 'Undergraduate', value: PLACEHOLDER },
-  { label: 'Admitted to Practice', value: PLACEHOLDER },
-  { label: 'Professional Memberships', value: PLACEHOLDER },
+  { label: 'Law School', value: ['Juris Doctor, St. Thomas University School of Law, Miami, Florida, 1999'] },
+  { label: 'Undergraduate', value: ['Degree in legal administration, University of West Florida, Pensacola, Florida, 1995'] },
+  { label: 'Admitted to Practice', value: ['Florida, 2000', 'Alabama, 2001'] },
+  { label: 'Professional Memberships', value: ['Alabama State Bar, Member', 'The Florida Bar, Member'] },
 ];
 
 // Images in public/images/generated/ (see docs/image-prompts.md).

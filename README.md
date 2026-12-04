@@ -15,7 +15,7 @@ content, layout and interactions, and a working contact form backend.
 | Route | Content |
 |---|---|
 | `/` | Homepage: hero, practice photo cards, What You Can Expect, Why Choose (portrait), family law, criminal defense, Highway 59, areas pill, personal injury / wills & probate panels, Baldwin County slideshow, contact form |
-| `/about` | About James M. Burns: hero, bio with portrait, career timeline, approach, education & admissions (placeholders), community, practice links, CTA |
+| `/about` | About James M. Burns: hero, bio with portrait, career timeline, approach, education & admissions, community, practice links, CTA |
 | `/practice-areas/<slug>` | 42 placeholder pages for every item in the Practice Areas menu and button grids (`noindex` until written; the 7 that replace original pages keep their SEO and are indexed) |
 | `/areas-we-serve/<slug>` | 9 location placeholder pages (`noindex`) |
 | `/family-law`, `/divorce`, `/criminal-defense`, `/dui-defense`, `/drug-charges`, `/battery-domestic-violence`, `/preliminary-hearings` | 301 redirects to their `/practice-areas/...` page (`vercel.json`, Express and the React router) |
@@ -28,7 +28,6 @@ Menus, button grids, locations and the placeholder page list all come from one f
 - **Images:** 17 placeholders in `public/images/generated/`. Prompts, sizes and where each is used: [`docs/image-prompts.md`](docs/image-prompts.md). Replace a file with the same name; no code change. `npm run placeholders` recreates only missing files.
 - **Portrait:** `public/images/james-burns.jpg` is the client's photo. Do not replace or regenerate it.
 - **Phone, email, address:** `siteConfig` in `src/data/site.js` (marked `TODO`).
-- **Education & admissions:** `educationAdmissions` in `src/data/about.js` (marked `TODO`).
 - **Placeholder pages:** practice-area and location pages show the "page is being prepared" template.
 
 ## Getting started

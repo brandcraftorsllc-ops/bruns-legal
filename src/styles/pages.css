@@ -111,7 +111,8 @@
 @media (min-width: 640px) { .edu-card__row { grid-template-columns: 14rem 1fr; gap: 1rem; } }
 .edu-card__row dt { font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.2em; color: hsl(var(--brass-deep)); padding-top: 0.2rem; }
 .edu-card__row dd { margin: 0; font-size: 15px; color: hsl(var(--navy)); }
-.edu-card__row dd.is-placeholder { justify-self: start; border: 1px dashed hsl(var(--brass)); border-radius: 0.375rem; background: hsl(var(--brass) / 0.1); padding: 0.125rem 0.5rem; font-size: 13px; font-style: italic; color: hsl(var(--brass-deep)); }
+.edu-card__line { display: block; line-height: 1.5; }
+.edu-card__line + .edu-card__line { margin-top: 0.25rem; }
 
 /* Community row */
 .community-row { margin-top: 3rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
