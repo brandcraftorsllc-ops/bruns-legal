@@ -1,0 +1,405 @@
+{
+  "source": "https://burns-legal-co.base44.app/",
+  "extracted": "2026-12-05",
+  "cities": [
+    {
+      "name": "Fairhope",
+      "focus": "Higher-value divorces and criminal defense",
+      "featured": true,
+      "photos": [
+        "fairhope-1",
+        "fairhope-2",
+        "fairhope-3",
+        "fairhope-4"
+      ]
+    },
+    {
+      "name": "Daphne",
+      "focus": "Family law, divorce, domestic violence and criminal defense",
+      "photos": [
+        "daphne-1",
+        "daphne-2",
+        "daphne-3",
+        "daphne-4"
+      ]
+    },
+    {
+      "name": "Gulf Shores",
+      "focus": "Divorce and criminal defense",
+      "photos": [
+        "gulf-shores-1",
+        "gulf-shores-2",
+        "gulf-shores-3",
+        "gulf-shores-4"
+      ]
+    },
+    {
+      "name": "Orange Beach",
+      "focus": "Divorce and criminal defense",
+      "photos": [
+        "orange-beach-1",
+        "orange-beach-2",
+        "orange-beach-3"
+      ]
+    },
+    {
+      "name": "Foley",
+      "focus": "DUI, drug charges, battery and criminal defense",
+      "photos": [
+        "foley-1",
+        "foley-2",
+        "foley-3",
+        "foley-4"
+      ]
+    },
+    {
+      "name": "Summerdale",
+      "focus": "DUI and drug charges",
+      "photos": [
+        "summerdale-1",
+        "summerdale-2",
+        "summerdale-3",
+        "summerdale-4"
+      ]
+    },
+    {
+      "name": "Robertsdale",
+      "focus": "DUI and drug charges",
+      "photos": [
+        "robertsdale-1",
+        "robertsdale-2",
+        "robertsdale-3",
+        "robertsdale-4"
+      ]
+    },
+    {
+      "name": "Loxley",
+      "focus": "DUI and drug charges",
+      "photos": [
+        "loxley-1",
+        "loxley-2",
+        "loxley-3",
+        "loxley-4"
+      ]
+    }
+  ],
+  "cityOptions": [
+    "Fairhope",
+    "Daphne",
+    "Gulf Shores",
+    "Orange Beach",
+    "Foley",
+    "Summerdale",
+    "Robertsdale",
+    "Loxley",
+    "Other"
+  ],
+  "criminalDefenseTags": [
+    "DUI charges",
+    "Simple marijuana possession",
+    "Drug charges & trafficking",
+    "Battery charges",
+    "Domestic violence",
+    "Preliminary hearings"
+  ],
+  "familyLawPoints": [
+    "Divorce & separation",
+    "Custody & visitation",
+    "Child support",
+    "Property & asset division"
+  ],
+  "footerExplore": [
+    {
+      "label": "Home",
+      "to": "/"
+    },
+    {
+      "label": "About James Burns",
+      "to": "/about"
+    },
+    {
+      "label": "Areas We Serve",
+      "hash": "areas-we-serve"
+    },
+    {
+      "label": "Contact",
+      "hash": "contact"
+    }
+  ],
+  "footerPracticeAreas": [
+    {
+      "label": "Family Law",
+      "to": "/family-law"
+    },
+    {
+      "label": "Divorce",
+      "to": "/divorce"
+    },
+    {
+      "label": "Criminal Defense",
+      "to": "/criminal-defense"
+    },
+    {
+      "label": "DUI Defense",
+      "to": "/dui-defense"
+    },
+    {
+      "label": "Drug Charges",
+      "to": "/drug-charges"
+    },
+    {
+      "label": "Battery & Domestic Violence",
+      "to": "/battery-domestic-violence"
+    },
+    {
+      "label": "Preliminary Hearings",
+      "to": "/preliminary-hearings"
+    }
+  ],
+  "gallery": [
+    {
+      "name": "Fairhope Pier",
+      "caption": "The pier at golden hour, when the bay turns to brass.",
+      "image": "gallery-fairhope-pier",
+      "alt": "The Fairhope Pier stretching into Mobile Bay at sunset"
+    },
+    {
+      "name": "Mobile Bay",
+      "caption": "Sailboats and slow water along the Eastern Shore.",
+      "image": "gallery-mobile-bay",
+      "alt": "Sailboats moored on Mobile Bay at golden hour"
+    },
+    {
+      "name": "Flora-Bama",
+      "caption": "A Gulf Coast institution right on the state line.",
+      "image": "gallery-flora-bama",
+      "alt": "A weathered beachside roadhouse lounge glowing at sunset"
+    },
+    {
+      "name": "The Hangout",
+      "caption": "Gulf Shores sand, string lights and summer nights.",
+      "image": "gallery-the-hangout",
+      "alt": "A beachfront restaurant courtyard with string lights in Gulf Shores"
+    },
+    {
+      "name": "OWA",
+      "caption": "Foley's lakeside boardwalk after dark.",
+      "image": "gallery-owa",
+      "alt": "A lakeside boardwalk and lit Ferris wheel at dusk in Foley"
+    }
+  ],
+  "highway59Route": [
+    "Interstate 65",
+    "Loxley",
+    "Robertsdale",
+    "Summerdale",
+    "Foley",
+    "The Beaches"
+  ],
+  "matterTypes": [
+    "Divorce",
+    "Family Law",
+    "DUI",
+    "Drug Charges",
+    "Battery or Domestic Violence",
+    "Preliminary Hearing",
+    "Other"
+  ],
+  "practiceAreas": [
+    {
+      "title": "Divorce",
+      "description": "Uncontested and contested divorces, with clear guidance on property, support and the decisions that follow.",
+      "icon": "heart",
+      "to": "/divorce"
+    },
+    {
+      "title": "Family Law Matters",
+      "description": "Custody, visitation, child support, modifications and the day-to-day legal questions families face.",
+      "icon": "users",
+      "to": "/family-law"
+    },
+    {
+      "title": "DUI Defense",
+      "description": "DUI charges, license issues and the traffic stops that lead to them, reviewed line by line.",
+      "icon": "car",
+      "to": "/dui-defense"
+    },
+    {
+      "title": "Drug Charges",
+      "description": "Marijuana possession, drug charges and trafficking allegations, defended from the first appearance.",
+      "icon": "leaf",
+      "to": "/drug-charges"
+    },
+    {
+      "title": "Battery",
+      "description": "Battery and assault charges, including cases that begin with a single phone call.",
+      "icon": "shield",
+      "to": "/battery-domestic-violence"
+    },
+    {
+      "title": "Domestic Violence",
+      "description": "Domestic violence accusations, protective orders and the consequences that come with them.",
+      "icon": "shieldAlert",
+      "to": "/battery-domestic-violence"
+    },
+    {
+      "title": "Preliminary Hearings",
+      "description": "The first court date in a criminal case, and often the most important one.",
+      "icon": "gavel",
+      "to": "/preliminary-hearings",
+      "featured": true
+    }
+  ],
+  "primaryNav": [
+    {
+      "label": "Home",
+      "to": "/"
+    },
+    {
+      "label": "About James Burns",
+      "to": "/about"
+    },
+    {
+      "label": "Family Law",
+      "to": "/family-law"
+    },
+    {
+      "label": "Divorce",
+      "to": "/divorce"
+    },
+    {
+      "label": "Criminal Defense",
+      "to": "/criminal-defense"
+    },
+    {
+      "label": "DUI Defense",
+      "to": "/dui-defense"
+    },
+    {
+      "label": "Drug Charges",
+      "to": "/drug-charges"
+    },
+    {
+      "label": "Battery & Domestic Violence",
+      "to": "/battery-domestic-violence"
+    },
+    {
+      "label": "Preliminary Hearings",
+      "to": "/preliminary-hearings"
+    },
+    {
+      "label": "Areas We Serve",
+      "hash": "areas-we-serve"
+    },
+    {
+      "label": "Contact",
+      "hash": "contact"
+    }
+  ],
+  "siteConfig": {
+    "name": "James Burns",
+    "tagline": "Attorney at Law",
+    "phone": "(251) 000-0000",
+    "phoneHref": "tel:+12510000000",
+    "email": "email@example.com",
+    "addressLines": [
+      "Office address",
+      "Baldwin County, AL"
+    ],
+    "themeColor": "#1B2B3A"
+  },
+  "whyChoose": [
+    {
+      "title": "Local to Baldwin County",
+      "body": "The roads, the courts and the communities here are not a map to him."
+    },
+    {
+      "title": "Personal attention",
+      "body": "Your case is handled by James Burns, not passed down a hallway."
+    },
+    {
+      "title": "Clear communication",
+      "body": "Plain answers about where things stand and what happens next."
+    },
+    {
+      "title": "Aggressive defense",
+      "body": "Prepared from the first court date, not the last."
+    }
+  ],
+  "allPaths": [
+    "/",
+    "/about",
+    "/family-law",
+    "/divorce",
+    "/criminal-defense",
+    "/dui-defense",
+    "/drug-charges",
+    "/battery-domestic-violence",
+    "/preliminary-hearings"
+  ],
+  "homeSeo": {
+    "path": "/",
+    "title": "Baldwin County Family Law and Criminal Defense Attorney | James Burns",
+    "description": "James Burns, Attorney at Law, represents clients in divorce, family law, DUI, drug charges and criminal defense in Fairhope, Daphne, Gulf Shores, Orange Beach, Foley and throughout Baldwin County, Alabama.",
+    "ogTitle": "Baldwin County Family Law and Criminal Defense Attorney | James Burns",
+    "ogDescription": "Family law and criminal defense representation for Fairhope, Daphne, Gulf Shores, Orange Beach, Foley and the surrounding communities."
+  },
+  "innerPages": [
+    {
+      "path": "/about",
+      "heading": "About James Burns",
+      "intro": "A Baldwin County attorney who understands the people and communities he serves. The full biography, background and credentials will be published here.",
+      "title": "About James Burns | Baldwin County Attorney",
+      "description": "James Burns is a Baldwin County, Alabama attorney representing families and individuals in family law and criminal defense matters."
+    },
+    {
+      "path": "/family-law",
+      "heading": "Family Law",
+      "intro": "Custody, visitation, child support, modifications and the family law questions that follow a separation. This page is being prepared.",
+      "title": "Baldwin County Family Law Attorney | James Burns",
+      "description": "Family law representation in Fairhope, Daphne, Gulf Shores and Orange Beach, Alabama — custody, support, property division and modifications."
+    },
+    {
+      "path": "/divorce",
+      "heading": "Divorce",
+      "intro": "Contested and uncontested divorce, property and asset division, support and the decisions that follow — with careful, discreet representation. This page is being prepared.",
+      "title": "Fairhope Divorce Attorney | James Burns",
+      "description": "Divorce representation in Fairhope and Daphne, Alabama, including careful, discreet handling of complex and high-value divorces."
+    },
+    {
+      "path": "/criminal-defense",
+      "heading": "Criminal Defense",
+      "intro": "DUI charges, marijuana possession, drug charges and trafficking, battery, domestic violence and preliminary hearings. This page is being prepared.",
+      "title": "Baldwin County Criminal Defense Attorney | James Burns",
+      "description": "Criminal defense in Baldwin County, Alabama — DUI, drug charges, battery, domestic violence and preliminary hearings, defended from the first court date."
+    },
+    {
+      "path": "/dui-defense",
+      "heading": "DUI Defense",
+      "intro": "DUI charges, license issues and the stops that lead to them — reviewed line by line. This page is being prepared.",
+      "title": "Baldwin County DUI Lawyer | James Burns",
+      "description": "DUI defense for residents and visitors in Baldwin County, Alabama, including the traffic stops that lead to charges on Highway 59 and the coast."
+    },
+    {
+      "path": "/drug-charges",
+      "heading": "Drug Charges",
+      "intro": "Simple marijuana possession, drug charges and trafficking allegations, defended from the first appearance. This page is being prepared.",
+      "title": "Foley Drug Charges Lawyer | James Burns",
+      "description": "Defense for marijuana possession, drug charges and trafficking allegations in Foley, Robertsdale, Loxley, Summerdale and across Baldwin County, Alabama."
+    },
+    {
+      "path": "/battery-domestic-violence",
+      "heading": "Battery & Domestic Violence",
+      "intro": "Battery and assault charges, domestic violence accusations and protective orders. This page is being prepared.",
+      "title": "Battery & Domestic Violence Defense | Baldwin County",
+      "description": "Defense for battery and domestic violence charges in Baldwin County, Alabama — including protective orders and the consequences that follow."
+    },
+    {
+      "path": "/preliminary-hearings",
+      "heading": "Preliminary Hearings",
+      "intro": "A preliminary hearing is often the first real look at the State's case — where probable cause is tested and where weaknesses surface. This page is being prepared.",
+      "title": "Preliminary Hearing Attorney in Alabama | James Burns",
+      "description": "Why the first court date matters in a criminal case. Preliminary hearing representation in Baldwin County, Alabama, from James Burns."
+    }
+  ]
+}

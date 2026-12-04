@@ -1,0 +1,49 @@
+/* Minimal reset (mirrors the reference's preflight) */
+*, ::before, ::after { box-sizing: border-box; border: 0 solid hsl(var(--border)); }
+* { outline-color: hsl(var(--ring) / 0.5); }
+html { line-height: 1.5; -webkit-text-size-adjust: 100%; tab-size: 4; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  line-height: inherit;
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+h1, h2, h3, h4, h5, h6 { font-size: inherit; font-weight: inherit; margin: 0; }
+p, figure, blockquote, dl, dd { margin: 0; }
+ol, ul { list-style: none; margin: 0; padding: 0; }
+a { color: inherit; text-decoration: inherit; }
+img, svg, video { display: block; vertical-align: middle; }
+img { max-width: 100%; height: auto; }
+button, input, select, textarea {
+  font: inherit; font-feature-settings: inherit; letter-spacing: inherit;
+  color: inherit; margin: 0; padding: 0; line-height: inherit;
+}
+button, select { text-transform: none; }
+button, [type='button'], [type='submit'] { -webkit-appearance: button; background-color: transparent; background-image: none; cursor: pointer; }
+textarea { resize: vertical; }
+input::placeholder, textarea::placeholder { opacity: 1; }
+address { font-style: normal; }
+:disabled { cursor: default; }
+::selection { background: hsl(var(--brass) / 0.35); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
+
+.site { min-height: 100vh; background: hsl(var(--background)); }
+.relative { position: relative; }
+.h-full { height: 100%; }
+.mt-5 { margin-top: 1.25rem; }
+.max-w-2xl { max-width: 42rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border-width: 0; }
+
+.container-6xl { margin-inline: auto; max-width: var(--container); padding-inline: 1.25rem; }
+@media (min-width: 768px) { .container-6xl { padding-inline: 2rem; } }
+
+/* Visible keyboard focus everywhere */
+:focus-visible { outline: 2px solid hsl(var(--brass)); outline-offset: 3px; border-radius: 2px; }
+.site-footer :focus-visible, .on-dark :focus-visible { outline-color: hsl(var(--brass)); }

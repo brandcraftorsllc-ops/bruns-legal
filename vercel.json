@@ -1,0 +1,82 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "framework": "vite",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/criminal-defense",
+      "destination": "/practice-areas/criminal-defense",
+      "permanent": true
+    },
+    {
+      "source": "/battery-domestic-violence",
+      "destination": "/practice-areas/domestic-violence",
+      "permanent": true
+    },
+    {
+      "source": "/drug-charges",
+      "destination": "/practice-areas/drug-crimes",
+      "permanent": true
+    },
+    {
+      "source": "/dui-defense",
+      "destination": "/practice-areas/dui-defense",
+      "permanent": true
+    },
+    {
+      "source": "/preliminary-hearings",
+      "destination": "/practice-areas/preliminary-hearings",
+      "permanent": true
+    },
+    {
+      "source": "/family-law",
+      "destination": "/practice-areas/family-law",
+      "permanent": true
+    },
+    {
+      "source": "/divorce",
+      "destination": "/practice-areas/divorce",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
+      ]
+    }
+  ]
+}

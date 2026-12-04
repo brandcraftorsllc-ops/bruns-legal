@@ -1,0 +1,797 @@
+{
+  "/": {
+    "title": "Baldwin County Family Law and Criminal Defense Attorney | James Burns",
+    "lang": "en",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "content": "width=device-width, initial-scale=1",
+        "name": "viewport"
+      },
+      {
+        "content": "#1B2B3A",
+        "name": "theme-color"
+      },
+      {
+        "content": "James Burns, Attorney at Law, represents clients in divorce, family law, DUI, drug charges and criminal defense in Fairhope, Daphne, Gulf Shores, Orange Beach, Foley and throughout Baldwin County, Alabama.",
+        "name": "description"
+      },
+      {
+        "content": "Baldwin County Family Law and Criminal Defense Attorney | James Burns",
+        "property": "og:title"
+      },
+      {
+        "content": "Family law and criminal defense representation for Fairhope, Daphne, Gulf Shores, Orange Beach, Foley and the surrounding communities.",
+        "property": "og:description"
+      },
+      {
+        "content": "website",
+        "property": "og:type"
+      },
+      {
+        "content": "on",
+        "name": "base44-analytics"
+      },
+      {
+        "content": "on",
+        "data-source": "default",
+        "name": "base44-visitor-tracking"
+      }
+    ],
+    "links": [
+      {
+        "rel": "preload",
+        "href": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/eee70ea6bc7c5c21ec4315096f88d03b_fairhope-1.jpeg"
+      },
+      {
+        "rel": "preload",
+        "href": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/2ce1dbfd03043d33fcf081a515ccab2b_daphne-1.jpeg"
+      },
+      {
+        "rel": "preload",
+        "href": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/1caa868f11fe7da30de74d4919b6e5e3_gulf-shores-1.jpeg"
+      },
+      {
+        "rel": "preload",
+        "href": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/c3bd255574d79b98c5a85cea2aa7a193_orange-beach-1.jpeg"
+      },
+      {
+        "rel": "preload",
+        "href": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/ec0e35916ebf816b5171dd0668cdff87_foley-1.jpeg"
+      },
+      {
+        "rel": "preload",
+        "href": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/7555d5a8b9bde62a798c2c18c525b44a_summerdale-1.jpeg"
+      },
+      {
+        "rel": "preload",
+        "href": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/4c6ac8cc214241cbab317744becde2d7_robertsdale-1.jpeg"
+      },
+      {
+        "rel": "preload",
+        "href": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/95625bd19b2b44e0a2b620b042cb34e1_loxley-1.jpeg"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/index-Z9eGjkzi.css"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/index-ChQQ8FLQ.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/routes-CoHO4TDM.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/MobileCallBar-Dshuu7Xn.js"
+      },
+      {
+        "rel": "icon",
+        "href": "https://media.base44.com/images/public/6b11f78e3519398b137a9f98/a1ba8a823901ed7703abce65b19a7f88_logo.png/v1/fit/w_180,h_180/a1ba8a823901ed7703abce65b19a7f88_logo.png"
+      }
+    ],
+    "canonical": null,
+    "jsonld": [],
+    "headings": [
+      "H1: Protecting Families and Defending Your Rights in Baldwin County",
+      "H2: Focused on what matters most to a family",
+      "H3: Divorce",
+      "H3: Family Law Matters",
+      "H3: DUI Defense",
+      "H3: Drug Charges",
+      "H3: Battery",
+      "H3: Domestic Violence",
+      "H3: Preliminary Hearings",
+      "H2: A Baldwin County attorney who knows the people here",
+      "H2: Divorce and family law, handled with discretion",
+      "H2: Criminal defense that starts the day you call",
+      "H3: The first court date matters more than most people realize.",
+      "H2: Stopped on Highway 59 on the Way to the Beach?",
+      "H2: Baldwin County, from the Eastern Shore to the beaches",
+      "H3: Fairhope",
+      "H3: Daphne",
+      "H3: Gulf Shores",
+      "H3: Orange Beach",
+      "H3: Foley",
+      "H3: Summerdale",
+      "H3: Robertsdale",
+      "H3: Loxley",
+      "H2: The place he lives and works, in its own light",
+      "H2: Request a free consultation"
+    ],
+    "images": [
+      {
+        "alt": "Golden hour over Mobile Bay from the Fairhope Pier in Baldwin County, Alabama",
+        "src": "https://media.base44.com/images/public/6b11f78e3519398b137a9f98/0f9bbcb20136051daedc034e3b0d1070_generated_image.png/v1/fill/w_1440,h_870,al_c,q_90,usm_0.66_1.00_0.01,enc_auto,quality_auto/0f9bbcb20136051daedc034e3b0d1070_generated_image.png"
+      },
+      {
+        "alt": "Fairhope, Alabama",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/eee70ea6bc7c5c21ec4315096f88d03b_fairhope-1.jpeg"
+      },
+      {
+        "alt": "Gulf Shores, Alabama",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/1caa868f11fe7da30de74d4919b6e5e3_gulf-shores-1.jpeg"
+      },
+      {
+        "alt": "Orange Beach, Alabama",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/c3bd255574d79b98c5a85cea2aa7a193_orange-beach-1.jpeg"
+      },
+      {
+        "alt": "A parent and child walking along the Mobile Bay shoreline at sunset",
+        "src": "https://media.base44.com/images/public/6b11f78e3519398b137a9f98/6e854f7f1b86bce4036f93fe948c34f2_generated_image.png/v1/fill/w_512,h_440,al_c,q_90,usm_0.66_1.00_0.01,enc_auto,quality_auto/6e854f7f1b86bce4036f93fe948c34f2_generated_image.png"
+      },
+      {
+        "alt": "A warm Southern courtroom with an oak bench, law books and a brass desk lamp",
+        "src": "https://media.base44.com/images/public/6b11f78e3519398b137a9f98/40053e6deb1eb53cb8f877647690e107_generated_image.png/v1/fill/w_483,h_418,al_c,q_90,usm_0.66_1.00_0.01,enc_auto,quality_auto/40053e6deb1eb53cb8f877647690e107_generated_image.png"
+      },
+      {
+        "alt": "A patrol car with its lights on at dusk along a coastal Alabama highway lined with palm and pine trees",
+        "src": "https://media.base44.com/images/public/6b11f78e3519398b137a9f98/723b8476fcc3d0afcc0fa940247e97af_generated_image.png/v1/fill/w_1086,h_340,al_c,q_90,usm_0.66_1.00_0.01,enc_auto,quality_auto/723b8476fcc3d0afcc0fa940247e97af_generated_image.png"
+      },
+      {
+        "alt": "Fairhope, Alabama — photo 1 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/eee70ea6bc7c5c21ec4315096f88d03b_fairhope-1.jpeg"
+      },
+      {
+        "alt": "Fairhope, Alabama — photo 2 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/bb11d11e814cabbc9619be4993d3ee12_fairhope-2.jpeg"
+      },
+      {
+        "alt": "Fairhope, Alabama — photo 3 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/bfe29a043cec7a3cc6aabcad2943a08a_fairhope-3.jpeg"
+      },
+      {
+        "alt": "Fairhope, Alabama — photo 4 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/6d5f28e2c36ccf0931938dfff6361bba_fairhope-4.jpeg"
+      },
+      {
+        "alt": "Daphne, Alabama — photo 1 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/2ce1dbfd03043d33fcf081a515ccab2b_daphne-1.jpeg"
+      },
+      {
+        "alt": "Daphne, Alabama — photo 2 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/dff9024c47bbb62ea35b7bdf61f35b5b_daphne-2.jpeg"
+      },
+      {
+        "alt": "Daphne, Alabama — photo 3 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/1d342d15f05a22a319c001bd2145a884_daphne-3.jpeg"
+      },
+      {
+        "alt": "Daphne, Alabama — photo 4 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/0806e2f6db37ccfdab93b76b89234ef0_daphne-4.jpeg"
+      },
+      {
+        "alt": "Gulf Shores, Alabama — photo 1 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/1caa868f11fe7da30de74d4919b6e5e3_gulf-shores-1.jpeg"
+      },
+      {
+        "alt": "Gulf Shores, Alabama — photo 2 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/b8cc8de7a9668f971851a21ba439d4ff_gulf-shores-2.jpeg"
+      },
+      {
+        "alt": "Gulf Shores, Alabama — photo 3 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/c95b83a5f73d68d69895ac13f5d2214d_gulf-shores-3.jpeg"
+      },
+      {
+        "alt": "Gulf Shores, Alabama — photo 4 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/98506b13d28c586ff97f1cadb3645839_gulf-shores-4.jpeg"
+      },
+      {
+        "alt": "Orange Beach, Alabama — photo 1 of 3",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/c3bd255574d79b98c5a85cea2aa7a193_orange-beach-1.jpeg"
+      },
+      {
+        "alt": "Orange Beach, Alabama — photo 2 of 3",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/242e77d274854838aff8aa26b77c9e08_orange-beach-2.jpeg"
+      },
+      {
+        "alt": "Orange Beach, Alabama — photo 3 of 3",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/812969a0d432c1766fc54d39d44b0bdb_orange-beach-3.jpeg"
+      },
+      {
+        "alt": "Foley, Alabama — photo 1 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/ec0e35916ebf816b5171dd0668cdff87_foley-1.jpeg"
+      },
+      {
+        "alt": "Foley, Alabama — photo 2 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/df9d75385e3c796f09a31e9b933490f2_foley-2.jpeg"
+      },
+      {
+        "alt": "Foley, Alabama — photo 3 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/1e10240001944077926ecb587f1ae64b_foley-3.jpeg"
+      },
+      {
+        "alt": "Foley, Alabama — photo 4 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/4d460b87d0d9407d19e8f7ac00e596ea_foley-4.jpeg"
+      },
+      {
+        "alt": "Summerdale, Alabama — photo 1 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/7555d5a8b9bde62a798c2c18c525b44a_summerdale-1.jpeg"
+      },
+      {
+        "alt": "Summerdale, Alabama — photo 2 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/9ed1c3c42942c12543c04a504607d883_summerdale-2.jpeg"
+      },
+      {
+        "alt": "Summerdale, Alabama — photo 3 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/6d91aa95c8a73caa58015729558c6fa8_summerdale-3.jpeg"
+      },
+      {
+        "alt": "Summerdale, Alabama — photo 4 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/315abe33a9f3555692c8fc312f7024ad_summerdale-4.jpeg"
+      },
+      {
+        "alt": "Robertsdale, Alabama — photo 1 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/4c6ac8cc214241cbab317744becde2d7_robertsdale-1.jpeg"
+      },
+      {
+        "alt": "Robertsdale, Alabama — photo 2 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/d69076fecbf203f32244e1739ac8411d_robertsdale-2.jpeg"
+      },
+      {
+        "alt": "Robertsdale, Alabama — photo 3 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/123f693519b77be6362319c257e6bfae_robertsdale-3.jpeg"
+      },
+      {
+        "alt": "Robertsdale, Alabama — photo 4 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/823a4f411d89ed0de090c16b7ac536f5_robertsdale-4.jpeg"
+      },
+      {
+        "alt": "Loxley, Alabama — photo 1 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/95625bd19b2b44e0a2b620b042cb34e1_loxley-1.jpeg"
+      },
+      {
+        "alt": "Loxley, Alabama — photo 2 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/3c6cbb93302fe87b2078ea30cd2eb7b9_loxley-2.jpeg"
+      },
+      {
+        "alt": "Loxley, Alabama — photo 3 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/574869eb87267d6510bba6d7b63ccd63_loxley-3.jpeg"
+      },
+      {
+        "alt": "Loxley, Alabama — photo 4 of 4",
+        "src": "https://base44.app/api/apps/6b11f78e3519398b137a9f98/files/mp/public/6b11f78e3519398b137a9f98/3bfa3114dca393315d310c78b860e450_loxley-4.jpeg"
+      },
+      {
+        "alt": "The Fairhope Pier stretching into Mobile Bay at sunset",
+        "src": "https://media.base44.com/images/public/6b11f78e3519398b137a9f98/93f7276a3f1bb358387b5ddbaecde923_generated_image.png/v1/fill/w_347,h_280,al_c,q_90,usm_0.66_1.00_0.01,enc_auto,quality_auto/93f7276a3f1bb358387b5ddbaecde923_generated_image.png"
+      },
+      {
+        "alt": "Sailboats moored on Mobile Bay at golden hour",
+        "src": "https://media.base44.com/images/public/6b11f78e3519398b137a9f98/b99a8c990853ac53ebf9f5cd2e8f1277_generated_image.png/v1/fill/w_347,h_280,al_c,q_90,usm_0.66_1.00_0.01,enc_auto,quality_auto/b99a8c990853ac53ebf9f5cd2e8f1277_generated_image.png"
+      },
+      {
+        "alt": "A weathered beachside roadhouse lounge glowing at sunset",
+        "src": "https://media.base44.com/images/public/6b11f78e3519398b137a9f98/9cb8497293dd738b2c1272d86d93006d_generated_image.png/v1/fill/w_347,h_280,al_c,q_90,usm_0.66_1.00_0.01,enc_auto,quality_auto/9cb8497293dd738b2c1272d86d93006d_generated_image.png"
+      },
+      {
+        "alt": "A beachfront restaurant courtyard with string lights in Gulf Shores",
+        "src": "https://media.base44.com/images/public/6b11f78e3519398b137a9f98/917d98e80e2e12fa5918bc035c9c09f0_generated_image.png/v1/fill/w_532,h_280,al_c,q_90,usm_0.66_1.00_0.01,enc_auto,quality_auto/917d98e80e2e12fa5918bc035c9c09f0_generated_image.png"
+      },
+      {
+        "alt": "A lakeside boardwalk and lit Ferris wheel at dusk in Foley",
+        "src": "https://media.base44.com/images/public/6b11f78e3519398b137a9f98/02155d6f1517feba191d233f6402a567_generated_image.png/v1/fill/w_532,h_280,al_c,q_90,usm_0.66_1.00_0.01,enc_auto,quality_auto/02155d6f1517feba191d233f6402a567_generated_image.png"
+      }
+    ]
+  },
+  "/about": {
+    "title": "About James Burns | Baldwin County Attorney",
+    "lang": "en",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "content": "width=device-width, initial-scale=1",
+        "name": "viewport"
+      },
+      {
+        "content": "#1B2B3A",
+        "name": "theme-color"
+      },
+      {
+        "content": "James Burns is a Baldwin County, Alabama attorney representing families and individuals in family law and criminal defense matters.",
+        "name": "description"
+      },
+      {
+        "content": "on",
+        "name": "base44-analytics"
+      },
+      {
+        "content": "on",
+        "data-source": "default",
+        "name": "base44-visitor-tracking"
+      }
+    ],
+    "links": [
+      {
+        "rel": "stylesheet",
+        "href": "/assets/index-Z9eGjkzi.css"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/index-ChQQ8FLQ.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/about-odc7O9S6.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/ComingSoon-Dg2MuptF.js"
+      },
+      {
+        "rel": "icon",
+        "href": "https://media.base44.com/images/public/6b11f78e3519398b137a9f98/a1ba8a823901ed7703abce65b19a7f88_logo.png/v1/fit/w_180,h_180/a1ba8a823901ed7703abce65b19a7f88_logo.png"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://burns-legal-co.base44.app/assets/MobileCallBar-Dshuu7Xn.js"
+      }
+    ],
+    "canonical": null,
+    "jsonld": [],
+    "headings": [
+      "H1: About James Burns"
+    ],
+    "images": []
+  },
+  "/family-law": {
+    "title": "Baldwin County Family Law Attorney | James Burns",
+    "lang": "en",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "content": "width=device-width, initial-scale=1",
+        "name": "viewport"
+      },
+      {
+        "content": "#1B2B3A",
+        "name": "theme-color"
+      },
+      {
+        "content": "Family law representation in Fairhope, Daphne, Gulf Shores and Orange Beach, Alabama — custody, support, property division and modifications.",
+        "name": "description"
+      },
+      {
+        "content": "on",
+        "name": "base44-analytics"
+      },
+      {
+        "content": "on",
+        "data-source": "default",
+        "name": "base44-visitor-tracking"
+      }
+    ],
+    "links": [
+      {
+        "rel": "stylesheet",
+        "href": "/assets/index-Z9eGjkzi.css"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/index-ChQQ8FLQ.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/family-law-DGx-Imiq.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/ComingSoon-Dg2MuptF.js"
+      },
+      {
+        "rel": "icon",
+        "href": "https://media.base44.com/images/public/6b11f78e3519398b137a9f98/a1ba8a823901ed7703abce65b19a7f88_logo.png/v1/fit/w_180,h_180/a1ba8a823901ed7703abce65b19a7f88_logo.png"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://burns-legal-co.base44.app/assets/MobileCallBar-Dshuu7Xn.js"
+      }
+    ],
+    "canonical": null,
+    "jsonld": [],
+    "headings": [
+      "H1: Family Law"
+    ],
+    "images": []
+  },
+  "/divorce": {
+    "title": "Fairhope Divorce Attorney | James Burns",
+    "lang": "en",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "content": "width=device-width, initial-scale=1",
+        "name": "viewport"
+      },
+      {
+        "content": "#1B2B3A",
+        "name": "theme-color"
+      },
+      {
+        "content": "Divorce representation in Fairhope and Daphne, Alabama, including careful, discreet handling of complex and high-value divorces.",
+        "name": "description"
+      },
+      {
+        "content": "on",
+        "name": "base44-analytics"
+      },
+      {
+        "content": "on",
+        "data-source": "default",
+        "name": "base44-visitor-tracking"
+      }
+    ],
+    "links": [
+      {
+        "rel": "stylesheet",
+        "href": "/assets/index-Z9eGjkzi.css"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/index-ChQQ8FLQ.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/divorce-DVhab_2S.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/ComingSoon-Dg2MuptF.js"
+      },
+      {
+        "rel": "icon",
+        "href": "https://media.base44.com/images/public/6b11f78e3519398b137a9f98/a1ba8a823901ed7703abce65b19a7f88_logo.png/v1/fit/w_180,h_180/a1ba8a823901ed7703abce65b19a7f88_logo.png"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://burns-legal-co.base44.app/assets/MobileCallBar-Dshuu7Xn.js"
+      }
+    ],
+    "canonical": null,
+    "jsonld": [],
+    "headings": [
+      "H1: Divorce"
+    ],
+    "images": []
+  },
+  "/criminal-defense": {
+    "title": "Baldwin County Criminal Defense Attorney | James Burns",
+    "lang": "en",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "content": "width=device-width, initial-scale=1",
+        "name": "viewport"
+      },
+      {
+        "content": "#1B2B3A",
+        "name": "theme-color"
+      },
+      {
+        "content": "Criminal defense in Baldwin County, Alabama — DUI, drug charges, battery, domestic violence and preliminary hearings, defended from the first court date.",
+        "name": "description"
+      },
+      {
+        "content": "on",
+        "name": "base44-analytics"
+      },
+      {
+        "content": "on",
+        "data-source": "default",
+        "name": "base44-visitor-tracking"
+      }
+    ],
+    "links": [
+      {
+        "rel": "stylesheet",
+        "href": "/assets/index-Z9eGjkzi.css"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/index-ChQQ8FLQ.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/criminal-defense-CKBByYI6.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/ComingSoon-Dg2MuptF.js"
+      },
+      {
+        "rel": "icon",
+        "href": "https://media.base44.com/images/public/6b11f78e3519398b137a9f98/a1ba8a823901ed7703abce65b19a7f88_logo.png/v1/fit/w_180,h_180/a1ba8a823901ed7703abce65b19a7f88_logo.png"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://burns-legal-co.base44.app/assets/MobileCallBar-Dshuu7Xn.js"
+      }
+    ],
+    "canonical": null,
+    "jsonld": [],
+    "headings": [
+      "H1: Criminal Defense"
+    ],
+    "images": []
+  },
+  "/dui-defense": {
+    "title": "Baldwin County DUI Lawyer | James Burns",
+    "lang": "en",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "content": "width=device-width, initial-scale=1",
+        "name": "viewport"
+      },
+      {
+        "content": "#1B2B3A",
+        "name": "theme-color"
+      },
+      {
+        "content": "DUI defense for residents and visitors in Baldwin County, Alabama, including the traffic stops that lead to charges on Highway 59 and the coast.",
+        "name": "description"
+      },
+      {
+        "content": "on",
+        "name": "base44-analytics"
+      },
+      {
+        "content": "on",
+        "data-source": "default",
+        "name": "base44-visitor-tracking"
+      }
+    ],
+    "links": [
+      {
+        "rel": "stylesheet",
+        "href": "/assets/index-Z9eGjkzi.css"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/index-ChQQ8FLQ.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/dui-defense-vYIODglI.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/ComingSoon-Dg2MuptF.js"
+      },
+      {
+        "rel": "icon",
+        "href": "https://media.base44.com/images/public/6b11f78e3519398b137a9f98/a1ba8a823901ed7703abce65b19a7f88_logo.png/v1/fit/w_180,h_180/a1ba8a823901ed7703abce65b19a7f88_logo.png"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://burns-legal-co.base44.app/assets/MobileCallBar-Dshuu7Xn.js"
+      }
+    ],
+    "canonical": null,
+    "jsonld": [],
+    "headings": [
+      "H1: DUI Defense"
+    ],
+    "images": []
+  },
+  "/drug-charges": {
+    "title": "Foley Drug Charges Lawyer | James Burns",
+    "lang": "en",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "content": "width=device-width, initial-scale=1",
+        "name": "viewport"
+      },
+      {
+        "content": "#1B2B3A",
+        "name": "theme-color"
+      },
+      {
+        "content": "Defense for marijuana possession, drug charges and trafficking allegations in Foley, Robertsdale, Loxley, Summerdale and across Baldwin County, Alabama.",
+        "name": "description"
+      },
+      {
+        "content": "on",
+        "name": "base44-analytics"
+      },
+      {
+        "content": "on",
+        "data-source": "default",
+        "name": "base44-visitor-tracking"
+      }
+    ],
+    "links": [
+      {
+        "rel": "stylesheet",
+        "href": "/assets/index-Z9eGjkzi.css"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/index-ChQQ8FLQ.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/drug-charges-BR67_LKZ.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/ComingSoon-Dg2MuptF.js"
+      },
+      {
+        "rel": "icon",
+        "href": "https://media.base44.com/images/public/6b11f78e3519398b137a9f98/a1ba8a823901ed7703abce65b19a7f88_logo.png/v1/fit/w_180,h_180/a1ba8a823901ed7703abce65b19a7f88_logo.png"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://burns-legal-co.base44.app/assets/MobileCallBar-Dshuu7Xn.js"
+      }
+    ],
+    "canonical": null,
+    "jsonld": [],
+    "headings": [
+      "H1: Drug Charges"
+    ],
+    "images": []
+  },
+  "/battery-domestic-violence": {
+    "title": "Battery & Domestic Violence Defense | Baldwin County",
+    "lang": "en",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "content": "width=device-width, initial-scale=1",
+        "name": "viewport"
+      },
+      {
+        "content": "#1B2B3A",
+        "name": "theme-color"
+      },
+      {
+        "content": "Defense for battery and domestic violence charges in Baldwin County, Alabama — including protective orders and the consequences that follow.",
+        "name": "description"
+      },
+      {
+        "content": "on",
+        "name": "base44-analytics"
+      },
+      {
+        "content": "on",
+        "data-source": "default",
+        "name": "base44-visitor-tracking"
+      }
+    ],
+    "links": [
+      {
+        "rel": "stylesheet",
+        "href": "/assets/index-Z9eGjkzi.css"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/index-ChQQ8FLQ.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/battery-domestic-violence-BILl8dsw.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/ComingSoon-Dg2MuptF.js"
+      },
+      {
+        "rel": "icon",
+        "href": "https://media.base44.com/images/public/6b11f78e3519398b137a9f98/a1ba8a823901ed7703abce65b19a7f88_logo.png/v1/fit/w_180,h_180/a1ba8a823901ed7703abce65b19a7f88_logo.png"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://burns-legal-co.base44.app/assets/MobileCallBar-Dshuu7Xn.js"
+      }
+    ],
+    "canonical": null,
+    "jsonld": [],
+    "headings": [
+      "H1: Battery & Domestic Violence"
+    ],
+    "images": []
+  },
+  "/preliminary-hearings": {
+    "title": "Preliminary Hearing Attorney in Alabama | James Burns",
+    "lang": "en",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "content": "width=device-width, initial-scale=1",
+        "name": "viewport"
+      },
+      {
+        "content": "#1B2B3A",
+        "name": "theme-color"
+      },
+      {
+        "content": "Why the first court date matters in a criminal case. Preliminary hearing representation in Baldwin County, Alabama, from James Burns.",
+        "name": "description"
+      },
+      {
+        "content": "on",
+        "name": "base44-analytics"
+      },
+      {
+        "content": "on",
+        "data-source": "default",
+        "name": "base44-visitor-tracking"
+      }
+    ],
+    "links": [
+      {
+        "rel": "stylesheet",
+        "href": "/assets/index-Z9eGjkzi.css"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/index-ChQQ8FLQ.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/preliminary-hearings-p21dhy5P.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/ComingSoon-Dg2MuptF.js"
+      },
+      {
+        "rel": "icon",
+        "href": "https://media.base44.com/images/public/6b11f78e3519398b137a9f98/a1ba8a823901ed7703abce65b19a7f88_logo.png/v1/fit/w_180,h_180/a1ba8a823901ed7703abce65b19a7f88_logo.png"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "https://burns-legal-co.base44.app/assets/MobileCallBar-Dshuu7Xn.js"
+      }
+    ],
+    "canonical": null,
+    "jsonld": [],
+    "headings": [
+      "H1: Preliminary Hearings"
+    ],
+    "images": []
+  }
+}

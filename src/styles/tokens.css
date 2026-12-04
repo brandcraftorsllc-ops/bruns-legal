@@ -1,0 +1,38 @@
+/* Design tokens extracted from the reference stylesheet (reference/bundle/index.pretty.css).
+   Colors are HSL triplets so they can be used with alpha: hsl(var(--navy) / 0.7). */
+:root {
+  --navy: 209 37% 17%;
+  --sand: 39 39% 93%;
+  --sand-deep: 38 28% 86%;
+  --teal: 180 30% 42%;
+  --brass: 36 34% 52%;
+  --brass-deep: 34 42% 36%;
+
+  --background: 39 39% 93%;
+  --foreground: 209 37% 17%;
+  --card: 0 0% 100%;
+  --border: 38 24% 84%;
+  --input: 38 24% 82%;
+  --ring: 180 30% 42%;
+  --muted-foreground: 209 14% 40%;
+  --accent: 180 30% 42%;
+  --destructive: 0 64% 45%;
+  --primary-foreground: 39 45% 96%;
+
+  --radius: 0.75rem;
+  --radius-lg: 0.5rem;
+  --radius-2xl: 1rem;
+
+  --font-heading: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --container: 72rem; /* max-w-6xl */
+}
+
+/* Breakpoints used throughout (Tailwind defaults on the reference):
+   sm 640px · md 768px · lg 1024px · xl 1280px · 2xl 1536px */
