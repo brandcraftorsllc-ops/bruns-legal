@@ -4,11 +4,11 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "concurrently -k -n web,api -c blue,green \"vite\" \"node --watch server/server.js\"",
+    "dev": "node scripts/image-versions.mjs && concurrently -k -n web,api -c blue,green \"vite\" \"node --watch server/server.js\"",
     "dev:web": "vite",
     "dev:api": "node --watch server/server.js",
     "images": "node scripts/optimize-images.mjs",
-    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/postbuild.mjs",
+    "build": "node scripts/image-versions.mjs && vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/postbuild.mjs",
     "preview": "vite preview",
     "start": "node server/server.js",
     "placeholders": "node scripts/make-placeholders.mjs"
