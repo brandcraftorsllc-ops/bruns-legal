@@ -72,7 +72,8 @@ while (queue.length) {
 for (const { from, to } of redirects) {
   const res = await fetch(BASE + from, { redirect: 'manual' });
   const loc = res.headers.get('location');
-  if (res.status !== 301 || loc !== to) problems.push(`redirect ${from} -> ${res.status} ${loc}`);
+  // Express answers 301; Vercel answers 308 for permanent redirects.
+  if (![301, 308].includes(res.status) || new URL(loc, BASE).pathname !== to) problems.push(`redirect ${from} -> ${res.status} ${loc}`);
   if (seen.get(to) !== 200) problems.push(`redirect target ${to} not 200`);
 }
 const nf = await fetch(BASE + '/this-page-does-not-exist');
