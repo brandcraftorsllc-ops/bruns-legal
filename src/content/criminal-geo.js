@@ -1,2 +1,870 @@
-// Filled in a later phase.
-export default [];
+// Criminal Defense geo pages (city and county angles). Each has its own local focus.
+const P = 'criminal-defense';
+
+export default [
+  /* ------------------------------------------------------------ Fairhope */
+  {
+    kind: 'service',
+    parent: P,
+    slug: 'fairhope-al-criminal-defense-lawyer',
+    crumb: 'Fairhope Criminal Defense',
+    areaServed: 'Fairhope, Alabama',
+    title: 'Fairhope, AL Criminal Defense Lawyer | James Burns',
+    description:
+      'Criminal defense for Fairhope, AL residents and visitors. James M. Burns handles DUI, drug, assault and other charges with discretion and care.',
+    label: 'Fairhope, Alabama',
+    h1: 'Fairhope Criminal Defense Lawyer',
+    sub: 'Discreet, experienced defense for a community where reputations matter.',
+    card: 'Discreet defense for Fairhope residents facing DUI, drug, assault and professional-reputation concerns.',
+    image: {
+      use: 'img:fairhope-2',
+      alt: 'A street clock and an American flag on a tree-lined downtown street in Fairhope, Alabama',
+      icon: 'gavel',
+    },
+    introTitle: 'When a charge touches a close community',
+    intro: [
+      'Fairhope is known for its walkable downtown, the municipal pier and a strong sense of community. Many residents are professionals, business owners and retirees who never expected to need a criminal defense lawyer. When a charge does arise, worries about reputation, employment and family often weigh as heavily as the case itself.',
+      'James M. Burns represents Fairhope residents and visitors with discretion and a steady hand. Whether the issue is a DUI after a dinner downtown, a disagreement that escalated or a charge connected to a family situation, he explains the process clearly and works toward an outcome that protects your record and your standing in the community.',
+    ],
+    handles: [
+      ['DUI after an evening out', 'Stops on Fairhope Avenue, Scenic 98 and nearby roads after restaurants, festivals or events.'],
+      ['Assault and disorderly conduct', 'Incidents at gatherings, sporting events or neighborhood disputes that escalated quickly.'],
+      ['Prescription and drug possession', 'Charges involving medication outside the original bottle or small amounts of marijuana.'],
+      ['Domestic-related charges', 'Accusations within a household that may also affect a pending divorce or custody matter.'],
+      ['Charges affecting professional licenses', 'Cases where a nurse, teacher, contractor or other licensed professional is worried about their career.'],
+      ['Record clearing', 'Reviewing whether older Fairhope charges may be eligible for expungement.'],
+    ],
+    helps: [
+      ['Discretion first', 'James understands that privacy matters in a close-knit town and handles each case accordingly.'],
+      ['Career-aware strategy', 'Possible effects on licenses, employment and background checks are considered from the start.'],
+      ['Local court familiarity', 'He knows how local municipal and county courts handle Eastern Shore cases.'],
+      ['Direct communication', 'You speak with James himself and get honest answers about what to expect.'],
+    ],
+    steps: [
+      ['A private first conversation', 'You meet with James to talk through the charge and your concerns about work and family.'],
+      ['Reviewing the paperwork', 'Citations, bond papers and court notices are reviewed so nothing is missed.'],
+      ['Investigating the facts', 'Reports, video and witness accounts are gathered and evaluated.'],
+      ['Choosing a path', 'You discuss negotiation, diversion-type options or a contested hearing.'],
+      ['Closing the matter', 'After resolution, you receive guidance on protecting your record going forward.'],
+    ],
+    local: {
+      title: 'Fairhope cases and the Eastern Shore courts',
+      text: [
+        'A charge from inside Fairhope city limits may begin in the municipal court, while more serious matters move through Baldwin County’s district and circuit courts. Each setting has its own schedule and routines, and knowing them helps a case move smoothly.',
+        'James has long ties to the Gulf Coast and knows the judges, prosecutors and lawyers who work on the Eastern Shore. He uses that familiarity to give Fairhope clients realistic expectations and thoughtful representation.',
+      ],
+    },
+    faq: [
+      ['Will a Fairhope charge show up on background checks?', 'Arrests and charges often appear on background checks even before a case is decided. How the case ends, and whether record relief is available later, affects what remains visible.'],
+      ['I am a licensed professional. Do I have to report a charge?', 'Some licensing boards have reporting rules. James can help you understand how a charge may interact with your license so you can plan carefully.'],
+      ['Can my case be handled quietly?', 'Court proceedings are generally public, but careful handling can limit unnecessary attention. Discretion is a priority throughout your case.'],
+      ['Does a first offense in Fairhope usually mean jail?', 'Outcomes depend on the charge, the facts and your history. Many first-time cases are resolved without jail, but no outcome can be promised in advance.'],
+      ['Can you meet with me privately about my concerns?', 'Yes. The first consultation is confidential, and you can speak openly about your situation and worries.'],
+    ],
+    related: ['fairhope', 'dui-defense', 'fairhope-al-high-asset-divorce-lawyer', 'expungement'],
+  },
+
+  /* ------------------------------------------------------------ Daphne */
+  {
+    kind: 'service',
+    parent: P,
+    slug: 'daphne-al-criminal-defense-lawyer',
+    crumb: 'Daphne Criminal Defense',
+    areaServed: 'Daphne, Alabama',
+    title: 'Daphne, AL Criminal Defense Lawyer | James Burns',
+    description:
+      'Criminal defense for Daphne, AL. James M. Burns defends domestic violence, DUI, drug and assault charges, often alongside related family matters.',
+    label: 'Daphne, Alabama',
+    h1: 'Daphne Criminal Defense Lawyer',
+    sub: 'Criminal charges and family life often overlap. Get a defense that sees the whole picture.',
+    card: 'Defense for Daphne families, including domestic violence cases that overlap with divorce or custody.',
+    image: {
+      use: 'img:daphne-2',
+      alt: 'A white chapel framed by live oaks draped in Spanish moss in Daphne, Alabama',
+      icon: 'shieldAlert',
+    },
+    flip: true,
+    introTitle: 'Defense with family life in mind',
+    intro: [
+      'Daphne is a growing city of families, commuters and neighborhoods that stretch from the bay to the interstate. Many criminal cases here involve people with children in local schools, jobs across the bay in Mobile and family members nearby. When a charge comes up, it rarely affects just one person.',
+      'James M. Burns represents Daphne residents in criminal matters ranging from traffic-related charges to serious felonies. Because he also practices family law, he is well placed to help when a criminal case overlaps with a divorce, a custody dispute or a protective order.',
+    ],
+    handles: [
+      ['Domestic violence accusations', 'Charges within a household, often paired with release conditions affecting where you can live.'],
+      ['DUI on I-10 and Highway 98', 'Stops along the interstate, the Causeway approach and busy commuter routes.'],
+      ['Drug possession', 'Charges arising from traffic stops, residences or shared vehicles.'],
+      ['Assault and harassment', 'Neighborhood disputes, workplace conflicts and incidents at local events.'],
+      ['Violations of protective orders', 'Allegations that an order or bond condition was broken.'],
+      ['Juvenile-adjacent concerns', 'Situations where a young adult in the household is charged and the family needs guidance.'],
+    ],
+    helps: [
+      ['Coordinating with family cases', 'James considers how criminal outcomes may affect custody, visitation and divorce proceedings.'],
+      ['Clarifying release conditions', 'He makes sure you understand no-contact and stay-away terms so you do not risk new charges.'],
+      ['Thorough fact review', 'Messages, call logs, video and witness accounts are examined in context.'],
+      ['Respectful advocacy', 'Every party is treated with dignity while your rights are firmly protected.'],
+    ],
+    steps: [
+      ['Initial consultation', 'You share what happened and any orders or family court issues already underway.'],
+      ['Immediate guidance', 'You learn what you can and cannot do while the case is pending.'],
+      ['Evidence gathering', 'Reports, recordings and communications are collected and reviewed.'],
+      ['Court strategy', 'James prepares for hearings and discusses options with the prosecutor.'],
+      ['Resolution and family planning', 'Once the case resolves, related family law issues are addressed as needed.'],
+    ],
+    local: {
+      title: 'Daphne, the Causeway and the interstate',
+      text: [
+        'Daphne sits at a crossroads, with Interstate 10, the Causeway and Highway 98 carrying traffic between Mobile and the Eastern Shore every day. Traffic stops on these routes lead to many DUI and drug cases, while the city’s neighborhoods produce a steady share of family-related matters.',
+        'Cases from Daphne may be heard in the local municipal court or in county courts depending on the charge. James is familiar with both and helps clients keep track of every date and requirement.',
+      ],
+    },
+    faq: [
+      ['Can a domestic violence charge affect my custody case?', 'Yes, it can. Family courts may consider allegations of violence when deciding custody. Coordinating both cases is important.'],
+      ['I was arrested on I-10. Where will my case be heard?', 'That depends on where the arrest occurred and which agency made it. James can confirm which court has your case and what comes next.'],
+      ['Can you help with both my criminal case and my divorce?', 'James practices both criminal defense and family law, which allows him to consider how each case affects the other.'],
+      ['What should I do if I am served with a protective order?', 'Follow it carefully and contact a lawyer right away. Hearings on these orders can come quickly and have lasting effects.'],
+      ['How quickly should I hire a lawyer after an arrest in Daphne?', 'As soon as possible. Early involvement helps preserve evidence and avoid missteps with release conditions.'],
+    ],
+    related: ['daphne', 'domestic-violence', 'daphne-al-child-custody-lawyer', 'dui-defense'],
+  },
+
+  /* ------------------------------------------------------------ Gulf Shores DUI */
+  {
+    kind: 'service',
+    parent: P,
+    slug: 'gulf-shores-al-dui-defense-attorney',
+    crumb: 'Gulf Shores DUI Defense',
+    areaServed: 'Gulf Shores, Alabama',
+    title: 'Gulf Shores, AL DUI Defense Attorney | James Burns',
+    description:
+      'Arrested for DUI in Gulf Shores, AL? James M. Burns helps visitors and residents with DUI charges, license questions and local court dates.',
+    label: 'Gulf Shores, Alabama',
+    h1: 'Gulf Shores DUI Defense Attorney',
+    sub: 'A beach vacation should not end with a DUI on your record. Local help can make the process clearer.',
+    card: 'DUI defense for Gulf Shores visitors and residents, including out-of-state drivers.',
+    image: {
+      use: 'img:gulf-shores-4',
+      alt: 'Aerial view of a coastal road running between sand dunes and the Gulf near Gulf Shores, Alabama',
+      icon: 'car',
+    },
+    introTitle: 'DUI charges in a beach town',
+    intro: [
+      'Gulf Shores welcomes large crowds from spring through late summer. Restaurants, beach bars and festivals keep the evenings busy, and Highway 59 and the Beach Boulevard corridor see heavy traffic. With that activity comes increased DUI enforcement, and many of the people arrested are visitors who live hundreds of miles away.',
+      'James M. Burns represents both visitors and residents charged with DUI in Gulf Shores. He reviews the stop, the field sobriety tests and any breath or blood testing, and he explains how the case and any license consequences may unfold, even if you have already returned home.',
+    ],
+    handles: [
+      ['Visitor DUI arrests', 'Charges against out-of-state drivers who were on vacation when stopped.'],
+      ['DUI after festivals and events', 'Arrests following concerts, holidays and busy weekends.'],
+      ['Beach Boulevard and Highway 59 stops', 'Stops on the main routes into and through Gulf Shores.'],
+      ['Golf cart and low-speed vehicle issues', 'Questions about impaired-driving allegations involving carts and similar vehicles.'],
+      ['Breath test challenges', 'Reviewing equipment maintenance, timing and procedures.'],
+      ['License and insurance concerns', 'Help understanding the impact on in-state and out-of-state licenses.'],
+    ],
+    helps: [
+      ['Handling cases from a distance', 'James helps out-of-state clients understand which steps may be handled without returning.'],
+      ['Reviewing every stage', 'The stop, testing and paperwork are each examined for problems.'],
+      ['Explaining license impact', 'You learn how an Alabama DUI may affect driving privileges at home.'],
+      ['Local court familiarity', 'He knows how DUI cases from Gulf Shores typically move through the local courts.'],
+    ],
+    steps: [
+      ['Call from wherever you are', 'Consultations can happen by phone, which helps visitors who have already left town.'],
+      ['Evidence request', 'Video, reports and test records are requested from the arresting agency.'],
+      ['Case evaluation', 'Strengths and weaknesses are reviewed, and you hear a realistic assessment.'],
+      ['Court handling', 'James explains appearance requirements and represents you at hearings.'],
+      ['License follow-through', 'You get guidance on any license steps required in Alabama or your home state.'],
+    ],
+    local: {
+      title: 'Beach season and DUI enforcement in Gulf Shores',
+      text: [
+        'From April through September, traffic on Highway 59 and Beach Boulevard swells with visitors heading to the beach, The Hangout and local restaurants. Police patrols increase on holidays and busy weekends, and DUI stops rise with the crowds.',
+        'Gulf Shores cases may begin in the city’s municipal court or in county court depending on the arresting agency. James can confirm where your case is and what it requires.',
+      ],
+    },
+    faq: [
+      ['I already drove home to another state. What now?', 'Your case continues in Alabama. A local lawyer can explain what is required, which appearances may be necessary and how to manage the case from home.'],
+      ['Will an Alabama DUI affect my home-state license?', 'Many states share driver information, so an Alabama DUI may affect your license at home. James can explain the general process and point you toward home-state questions.'],
+      ['Can a DUI be charged for driving a golf cart?', 'Impaired-driving laws can apply to various motorized vehicles depending on the circumstances. The details of where and how you were driving matter.'],
+      ['Is it worth hiring a lawyer for a first DUI?', 'A first DUI can still affect your license, insurance and record. Having someone review the evidence often reveals options you would not otherwise know about.'],
+      ['How long will my Gulf Shores DUI case take?', 'Timelines vary based on the court’s schedule and the issues in the case. You will get regular updates as the case moves forward.'],
+    ],
+    related: ['gulf-shores', 'dui-defense', 'orange-beach-al-dui-defense-attorney', 'minor-in-possession'],
+  },
+
+  /* ------------------------------------------------------------ Orange Beach DUI */
+  {
+    kind: 'service',
+    parent: P,
+    slug: 'orange-beach-al-dui-defense-attorney',
+    crumb: 'Orange Beach DUI Defense',
+    areaServed: 'Orange Beach, Alabama',
+    title: 'Orange Beach, AL DUI Defense Attorney | James Burns',
+    description:
+      'DUI and boating under the influence questions in Orange Beach, AL. James M. Burns defends visitors and residents facing impaired-driving charges.',
+    label: 'Orange Beach, Alabama',
+    h1: 'Orange Beach DUI Defense Attorney',
+    sub: 'On the road or on the water, an impaired-operation charge deserves a careful defense.',
+    card: 'DUI and boating-related impaired-operation defense for Orange Beach visitors and residents.',
+    image: {
+      use: 'img:orange-beach-2',
+      alt: 'A marina filled with boats in front of high-rise condominiums in Orange Beach, Alabama',
+      icon: 'car',
+    },
+    flip: true,
+    introTitle: 'Impaired-driving cases on the coast',
+    intro: [
+      'Orange Beach is a destination for boating, fishing charters and waterfront dining. Perdido Beach Boulevard and Canal Road are busy throughout the warmer months, and marinas and waterways see heavy traffic on weekends. Impaired-operation charges here can involve cars, golf carts or boats.',
+      'James M. Burns represents people charged with DUI and related offenses in Orange Beach, many of them visitors staying in condos and rentals. He reviews the circumstances of the stop, the testing and the paperwork, and he explains the process clearly, especially for clients who need to manage the case from out of state.',
+    ],
+    handles: [
+      ['DUI on Perdido Beach Boulevard', 'Stops along the main coastal route through Orange Beach.'],
+      ['Canal Road and Foley Beach Express stops', 'Arrests on the routes connecting Orange Beach with Foley and the interstate.'],
+      ['Boating under the influence', 'Questions about impaired operation of boats and personal watercraft.'],
+      ['Visitor and rental cases', 'Charges against people staying in condos, beach houses and vacation rentals.'],
+      ['Refusal and testing issues', 'Questions about declining tests and the reliability of results.'],
+      ['Related charges', 'Open container, drug possession or traffic charges filed alongside a DUI.'],
+    ],
+    helps: [
+      ['Reviewing land and water stops', 'Stops on the road and on the water follow different practices, and each is examined carefully.'],
+      ['Clear guidance for visitors', 'James explains what is required and helps reduce unnecessary trips back.'],
+      ['Testing scrutiny', 'Breath and blood procedures are reviewed for accuracy and proper handling.'],
+      ['Thoughtful negotiation', 'When appropriate, he works toward resolutions that limit long-term consequences.'],
+    ],
+    steps: [
+      ['Free consultation', 'You describe the stop, whether it happened on land or water, and share any paperwork.'],
+      ['Record requests', 'Reports, video and testing records are requested.'],
+      ['Evaluation', 'Each part of the stop and testing is reviewed for problems.'],
+      ['Representation in court', 'James handles hearings and explains whether you need to attend.'],
+      ['Wrap-up', 'You receive guidance on license, insurance and any record-related steps.'],
+    ],
+    local: {
+      title: 'Orange Beach from April through September',
+      text: [
+        'During the busy season, Perdido Beach Boulevard, Canal Road and the Foley Beach Express carry steady traffic between Orange Beach, Foley and Highway 59. Waterways near Perdido Pass and the back bays also fill with boats, and law enforcement increases patrols on both land and water.',
+        'Orange Beach cases may start in the city’s municipal court or in county court, depending on the circumstances. James can help you understand where your case is and how it is likely to proceed.',
+      ],
+    },
+    faq: [
+      ['Can I be charged with BUI while driving a boat?', 'Yes. Alabama law addresses impaired operation of vessels. The specific facts of the stop and testing are important to any defense.'],
+      ['I was staying at a rental and drove a short distance. Does that matter?', 'The distance driven does not usually prevent a charge, but the circumstances of the stop and the evidence can still be challenged.'],
+      ['Will my case be handled in Orange Beach?', 'It depends on where the arrest occurred and which agency made it. James can confirm the court and explain the process.'],
+      ['Do I need to come back to Alabama for court?', 'Not always. Appearance requirements vary, and a local attorney can often explain options for handling certain matters.'],
+      ['What happens to my license after a DUI arrest?', 'There may be a separate license process in addition to the criminal case. Get advice soon after the arrest to understand your options.'],
+    ],
+    related: ['orange-beach', 'dui-defense', 'gulf-shores-al-dui-defense-attorney', 'foley-al-dui-defense-lawyer'],
+  },
+
+  /* ------------------------------------------------------------ Foley Drug Crimes */
+  {
+    kind: 'service',
+    parent: P,
+    slug: 'foley-al-drug-crimes-lawyer',
+    crumb: 'Foley Drug Crimes Defense',
+    areaServed: 'Foley, Alabama',
+    title: 'Foley, AL Drug Crimes Lawyer | James Burns',
+    description:
+      'Drug charges in Foley, AL, from Highway 59 stops to home searches. James M. Burns defends possession, paraphernalia and distribution cases.',
+    label: 'Foley, Alabama',
+    h1: 'Foley Drug Crimes Lawyer',
+    sub: 'Foley sits where Highway 59 and the beach traffic meet. Many drug cases start with a stop here.',
+    card: 'Defense for drug charges arising from Foley traffic stops, searches and investigations.',
+    image: {
+      use: 'img:foley-4',
+      alt: 'Historic brick storefronts with parked trucks along a downtown street in Foley, Alabama',
+      icon: 'leaf',
+    },
+    introTitle: 'Drug charges at the crossroads of south Baldwin',
+    intro: [
+      'Foley is a busy hub for south Baldwin County, where Highway 59, the Foley Beach Express and Highway 98 come together near shopping centers, OWA and the routes to the beach. Heavy traffic means frequent traffic stops, and some of those stops lead to searches and drug charges for both residents and visitors.',
+      'James M. Burns defends people charged with drug offenses in Foley, from marijuana and pill possession to allegations of distribution. He reviews why you were stopped, how the search was conducted and whether the evidence supports the charge, and he explains your options clearly.',
+    ],
+    handles: [
+      ['Highway 59 traffic stop searches', 'Drug charges arising from stops on the main route through Foley.'],
+      ['Marijuana possession', 'Small-amount possession charges that can still affect jobs and records.'],
+      ['Prescription pill charges', 'Medication found without a prescription or outside its original container.'],
+      ['Possession with intent', 'Allegations based on packaging, quantity, scales or cash.'],
+      ['Hotel and rental searches', 'Searches of rooms or rentals near the outlets and entertainment areas.'],
+      ['Paraphernalia and related charges', 'Additional charges often filed alongside possession.'],
+    ],
+    helps: [
+      ['Questioning the stop', 'Why officers stopped and searched you is often the most important issue.'],
+      ['Testing possession claims', 'Shared cars and rooms raise real questions about who possessed what.'],
+      ['Lab and evidence review', 'Testing, handling and documentation are reviewed for problems.'],
+      ['Exploring alternatives', 'Where available, options that limit long-term consequences are considered.'],
+    ],
+    steps: [
+      ['Consultation', 'You explain the stop or search and share your paperwork.'],
+      ['Discovery', 'Reports, video and lab results are requested.'],
+      ['Motion review', 'James evaluates whether evidence can be challenged.'],
+      ['Options discussion', 'You review dismissal efforts, programs, negotiation or trial.'],
+      ['Resolution', 'The case is resolved, and you learn about any future record relief.'],
+    ],
+    local: {
+      title: 'Foley, OWA and the beach routes',
+      text: [
+        'From April through September, Foley’s roads carry beach traffic from across the region, along with visitors to OWA and the outlet shops. Officers patrol Highway 59, the Foley Beach Express and Highway 98 heavily during this season, and many drug cases begin with stops for speeding, lane changes or equipment issues.',
+        'Foley cases may be heard in the city’s municipal court or in Baldwin County courts. James is familiar with how these cases are handled locally and helps clients understand each step.',
+      ],
+    },
+    faq: [
+      ['Can police search my car during a traffic stop in Foley?', 'Officers need a legal basis to search, such as consent or probable cause. Whether that basis existed depends on the specific facts of your stop.'],
+      ['I consented to the search. Is my case hopeless?', 'Not necessarily. Whether consent was voluntary and what it covered can still be examined, and other issues may exist in the case.'],
+      ['Will my case be in Foley or Bay Minette?', 'That depends on the charge and the arresting agency. James can confirm where your case is pending.'],
+      ['Can a drug charge affect my job?', 'Drug convictions can affect employment, licensing and background checks. These concerns should be considered in the defense strategy.'],
+      ['Are there programs that can help avoid a conviction?', 'Some cases may qualify for programs or alternative resolutions, depending on the charge and your history. Eligibility varies.'],
+    ],
+    related: ['foley', 'drug-crimes', 'foley-al-dui-defense-lawyer', 'drug-trafficking'],
+  },
+
+  /* ------------------------------------------------------------ Foley DUI */
+  {
+    kind: 'service',
+    parent: P,
+    slug: 'foley-al-dui-defense-lawyer',
+    crumb: 'Foley DUI Defense',
+    areaServed: 'Foley, Alabama',
+    title: 'Foley, AL DUI Defense Lawyer | James Burns',
+    description:
+      'Charged with DUI in Foley, AL? James M. Burns reviews Highway 59 and Beach Express stops, field tests and breath results for drivers.',
+    label: 'Foley, Alabama',
+    h1: 'Foley DUI Defense Lawyer',
+    sub: 'Foley’s busy roads see many DUI stops. The details of yours may make a real difference.',
+    card: 'DUI defense for drivers stopped in Foley on Highway 59, Highway 98 or the Foley Beach Express.',
+    image: {
+      use: 'img:foley-1',
+      alt: 'A wide main road lined with historic buildings in Foley, Alabama',
+      icon: 'car',
+    },
+    flip: true,
+    introTitle: 'DUI charges on Foley’s main roads',
+    intro: [
+      'Foley sees a mix of local commuters, workers heading to the beach towns and visitors traveling to OWA, the outlets and the coast. Highway 59, Highway 98 and the Foley Beach Express all carry heavy traffic, especially at night and on weekends, and DUI arrests are common along these routes.',
+      'James M. Burns represents drivers charged with DUI in Foley, whether they live nearby or were just passing through. He examines the reason for the stop, the conditions during field testing and the reliability of any chemical tests, and then explains the realistic options available.',
+    ],
+    handles: [
+      ['Highway 59 DUI stops', 'Arrests along the main north-south route through Foley.'],
+      ['Foley Beach Express stops', 'DUI arrests on the route connecting Foley with Orange Beach.'],
+      ['Highway 98 arrests', 'Stops on the east-west corridor through the city.'],
+      ['DUI after events at OWA', 'Arrests following concerts, events and evenings out.'],
+      ['Commercial and work drivers', 'DUI charges that may affect a work vehicle or commercial license.'],
+      ['Repeat DUI charges', 'Cases involving prior offenses and increased consequences.'],
+    ],
+    helps: [
+      ['Video review', 'Dash camera and body camera recordings are examined for inconsistencies.'],
+      ['Field test conditions', 'Roadside surfaces, lighting, footwear and health issues are considered.'],
+      ['Testing procedures', 'Breath and blood test records are reviewed for accuracy.'],
+      ['License guidance', 'James explains the license process and steps that may preserve driving privileges.'],
+    ],
+    steps: [
+      ['Early call', 'Contact the office soon after the arrest to protect time-sensitive options.'],
+      ['Evidence gathering', 'Video, reports and test records are requested.'],
+      ['Detailed review', 'Each step of the stop and arrest is analyzed.'],
+      ['Strategy', 'You decide whether to negotiate, contest the charge or pursue another path.'],
+      ['Moving forward', 'After resolution, you receive guidance on license and insurance steps.'],
+    ],
+    local: {
+      title: 'Foley traffic from April through September',
+      text: [
+        'During the spring and summer beach season, Foley’s highways carry visitors from across the South toward Gulf Shores and Orange Beach. Patrols increase on holidays and busy weekends, and DUI stops become more frequent.',
+        'Foley DUI cases may be heard in the city’s municipal court or in county court. James knows how these courts typically handle DUI cases and what you can expect.',
+      ],
+    },
+    faq: [
+      ['Does Foley have its own court for DUI cases?', 'Many DUI cases from inside city limits are handled in the municipal court, while others go to county court. James can confirm where your case is.'],
+      ['Can I keep driving after a DUI arrest?', 'That depends on the license process and your situation. Getting advice early helps you understand your options.'],
+      ['I have a commercial license. What should I know?', 'A DUI can have additional consequences for commercial drivers, even when driving a personal vehicle. These issues should be addressed early.'],
+      ['Can field sobriety tests be challenged?', 'Yes. Conditions, instructions and medical factors can affect performance and how results are interpreted.'],
+      ['What if this is not my first DUI?', 'Prior offenses can increase consequences, which makes early review and strategy especially important.'],
+    ],
+    related: ['foley', 'dui-defense', 'foley-al-drug-crimes-lawyer', 'orange-beach-al-dui-defense-attorney'],
+  },
+
+  /* ------------------------------------------------------------ Summerdale DUI */
+  {
+    kind: 'service',
+    parent: P,
+    slug: 'summerdale-al-dui-defense-attorney',
+    crumb: 'Summerdale DUI Defense',
+    areaServed: 'Summerdale, Alabama',
+    title: 'Summerdale, AL DUI Defense Attorney | James Burns',
+    description:
+      'Stopped for DUI in Summerdale, AL on the way to the beach? James M. Burns helps drivers understand the charge, the court and their options.',
+    label: 'Summerdale, Alabama',
+    h1: 'Summerdale DUI Defense Attorney',
+    sub: 'A small town on a busy highway. A stop here can turn a beach trip into a court date.',
+    card: 'DUI defense for drivers stopped in Summerdale along Highway 59.',
+    image: {
+      use: 'img:summerdale-4',
+      alt: 'A quiet two-lane road running through tall pines near Summerdale, Alabama',
+      icon: 'car',
+    },
+    introTitle: 'A small town with a lot of passing traffic',
+    intro: [
+      'Summerdale is a small community on Highway 59, surrounded by farmland and pine forests. Its roads carry steady local traffic year-round, and during beach season they also carry thousands of travelers heading south toward Foley and the coast. Speed changes through town and frequent patrols mean that DUI stops are a real concern for drivers passing through.',
+      'James M. Burns represents drivers charged with DUI in Summerdale, including many who live in other states. He explains how small-town courts handle these cases, reviews the evidence carefully and helps clients understand what will be required of them.',
+    ],
+    handles: [
+      ['Highway 59 stops', 'DUI arrests on the main route through Summerdale.'],
+      ['Out-of-state drivers', 'Help for visitors who were stopped while traveling to the beach.'],
+      ['Speeding stops that became DUI', 'Cases that began with a speed or lane violation.'],
+      ['Rural road stops', 'Arrests on county roads surrounding Summerdale.'],
+      ['Testing questions', 'Reviewing breath and blood testing procedures.'],
+      ['License consequences', 'Explaining the license impact for Alabama and out-of-state drivers.'],
+    ],
+    helps: [
+      ['Reviewing the reason for the stop', 'Changing speed limits and lane rules make the basis for a stop especially important.'],
+      ['Help from a distance', 'Visitors learn what can be handled without repeated trips back.'],
+      ['Testing review', 'Procedures, timing and equipment records are examined.'],
+      ['Straight answers', 'You will get an honest assessment of the case and your options.'],
+    ],
+    steps: [
+      ['Phone or in-person consultation', 'You describe the stop and share your paperwork.'],
+      ['Record requests', 'Video, reports and test results are requested.'],
+      ['Case analysis', 'Each part of the stop is reviewed for problems.'],
+      ['Court handling', 'James represents you and explains any appearance requirements.'],
+      ['Resolution', 'The case is resolved, and you receive guidance on next steps.'],
+    ],
+    local: {
+      title: 'Highway 59 through Summerdale',
+      text: [
+        'From April through September, Highway 59 through Summerdale fills with beach traffic. The route passes from open highway into town and back again, and drivers unfamiliar with the area may not notice changes in speed limits or traffic patterns.',
+        'Depending on the arresting agency, a Summerdale case may land in a local municipal court or in county court. The office can find out which one has your file and tell you what the next date involves.',
+      ],
+    },
+    faq: [
+      ['Why are there so many stops in Summerdale?', 'Highway 59 carries heavy traffic through a small town, and speed limits change along the route. That combination leads to frequent traffic stops.'],
+      ['I was only passing through. Do I need a local lawyer?', 'A local lawyer can explain how the court handles cases like yours and may help reduce the burden of traveling back.'],
+      ['Can a speeding stop lead to a DUI charge?', 'Yes. Officers may look for signs of impairment during any stop. Whether the evidence supports a DUI charge is a separate question.'],
+      ['What should I bring to my consultation?', 'Bring your citation, bond paperwork, any license notices and a list of dates. If you are out of state, these can be shared electronically.'],
+      ['How long will my case take?', 'Timing depends on the court and the issues in the case. You will receive updates as the case moves forward.'],
+    ],
+    related: ['summerdale', 'dui-defense', 'loxley-al-dui-defense-attorney', 'robertsdale-al-drug-crimes-lawyer'],
+  },
+
+  /* ------------------------------------------------------------ Robertsdale Drug Crimes */
+  {
+    kind: 'service',
+    parent: P,
+    slug: 'robertsdale-al-drug-crimes-lawyer',
+    crumb: 'Robertsdale Drug Crimes Defense',
+    areaServed: 'Robertsdale, Alabama',
+    title: 'Robertsdale, AL Drug Crimes Lawyer | James Burns',
+    description:
+      'Drug charges in Robertsdale, AL from Highway 59 and I-10 area stops. James M. Burns defends possession and distribution cases with care.',
+    label: 'Robertsdale, Alabama',
+    h1: 'Robertsdale Drug Crimes Lawyer',
+    sub: 'Central Baldwin County sees drug cases from both local streets and through traffic. Know your options.',
+    card: 'Defense for drug charges in Robertsdale, including stops along Highway 59 and nearby routes.',
+    image: {
+      use: 'img:robertsdale-4',
+      alt: 'Aerial view of farm fields stretching to the horizon around Robertsdale, Alabama',
+      icon: 'leaf',
+    },
+    flip: true,
+    introTitle: 'Drug charges in the heart of the county',
+    intro: [
+      'Robertsdale sits in the middle of Baldwin County, with Highway 59 running through town and Interstate 10 a short drive north. Farmland surrounds the city, and its roads carry both local residents and travelers headed to the coast. Drug charges here arise from traffic stops, home searches and investigations involving people who live in the area.',
+      'James M. Burns defends people charged with drug offenses in Robertsdale and the surrounding communities. He reviews the circumstances of every stop and search, questions whether the evidence actually ties you to the drugs and explains the possible outcomes in plain terms.',
+    ],
+    handles: [
+      ['Traffic stop searches', 'Drug charges arising from stops along Highway 59 and nearby county roads.'],
+      ['Home and property searches', 'Charges based on search warrants for homes, farms or outbuildings.'],
+      ['Methamphetamine and pill charges', 'Allegations involving controlled substances and prescription medication.'],
+      ['Marijuana possession', 'Small-amount charges that can still have lasting consequences.'],
+      ['Distribution allegations', 'Claims of selling or intending to sell drugs.'],
+      ['Shared-residence cases', 'Charges where several people live in or use the same space.'],
+    ],
+    helps: [
+      ['Warrant review', 'The basis for any search warrant is examined for problems.'],
+      ['Stop and search analysis', 'James evaluates whether officers had a lawful reason to stop and search.'],
+      ['Possession questions', 'Shared homes, vehicles and property raise questions about who possessed the drugs.'],
+      ['Practical options', 'He explores programs or resolutions that may limit long-term harm when appropriate.'],
+    ],
+    steps: [
+      ['Consultation', 'You describe how the charge arose and share any paperwork.'],
+      ['Evidence request', 'Reports, warrants, video and lab results are requested.'],
+      ['Legal review', 'The search and the evidence are analyzed for weaknesses.'],
+      ['Options discussion', 'You review possible paths, including motions and negotiation.'],
+      ['Resolution', 'The case concludes, and you learn about future record-clearing options.'],
+    ],
+    local: {
+      title: 'Highway 59 and central Baldwin County',
+      text: [
+        'From April through September, Highway 59 through Robertsdale carries a surge of beach traffic, and stops for speeding or equipment issues increase. Some of these stops lead to searches and drug charges for travelers who are far from home.',
+        'Robertsdale also has many long-time residents and farming families. James understands the community and how local courts approach drug cases from this part of the county.',
+      ],
+    },
+    faq: [
+      ['Can police search a farm or outbuilding without a warrant?', 'Rules for searching property depend on many factors, including consent and whether an exception applies. Each search must be reviewed on its own facts.'],
+      ['What if several people live in the home where drugs were found?', 'The State must show who knew about and controlled the drugs. Shared living situations often create real questions.'],
+      ['Will my case be heard in Robertsdale?', 'It depends on the charge and the arresting agency. Some cases go through local courts, while more serious cases move to county courts.'],
+      ['Are first-time drug charges handled differently?', 'A first offense may open the door to options that are not available later, but eligibility depends on the charge and the court.'],
+      ['Should I talk to investigators?', 'Speak with a lawyer first. Statements can be used as evidence, and it is important to understand your rights.'],
+    ],
+    related: ['robertsdale', 'drug-crimes', 'summerdale-al-dui-defense-attorney', 'drug-trafficking'],
+  },
+
+  /* ------------------------------------------------------------ Loxley DUI */
+  {
+    kind: 'service',
+    parent: P,
+    slug: 'loxley-al-dui-defense-attorney',
+    crumb: 'Loxley DUI Defense',
+    areaServed: 'Loxley, Alabama',
+    title: 'Loxley, AL DUI Defense Attorney | James Burns',
+    description:
+      'DUI stop near I-10 or Highway 59 in Loxley, AL? James M. Burns defends drivers and explains the court process for residents and visitors.',
+    label: 'Loxley, Alabama',
+    h1: 'Loxley DUI Defense Attorney',
+    sub: 'Loxley is where interstate traffic turns south toward the beach. A stop here deserves close review.',
+    card: 'DUI defense for drivers stopped in Loxley near Interstate 10 and Highway 59.',
+    image: {
+      use: 'img:loxley-4',
+      alt: 'A quiet residential road at sunset in Loxley, Alabama',
+      icon: 'car',
+    },
+    introTitle: 'The first stop on the way to the coast',
+    intro: [
+      'Loxley sits at the junction of Interstate 10 and Highway 59, where travelers leave the interstate and head south toward Robertsdale, Foley and the beaches. That makes it the first Baldwin County town many visitors pass through, and it sees a large share of traffic stops on busy weekends.',
+      'James M. Burns represents drivers charged with DUI in Loxley, whether they live in town or were just beginning their vacation. He reviews the stop, the testing and the documentation, and he explains what to expect in clear, practical terms.',
+    ],
+    handles: [
+      ['Interstate exit stops', 'DUI arrests near the I-10 interchange and the start of Highway 59.'],
+      ['Highway 59 DUI', 'Stops on the route south through Loxley toward Robertsdale.'],
+      ['Out-of-state drivers', 'Help for visitors who were stopped on the way to or from the beach.'],
+      ['Late-night and early-morning stops', 'Arrests during long drives, when fatigue can be mistaken for impairment.'],
+      ['Testing questions', 'Reviewing breath and blood procedures and timing.'],
+      ['License concerns', 'Explaining license consequences for Alabama and out-of-state drivers.'],
+    ],
+    helps: [
+      ['Fatigue versus impairment', 'Long drives can cause signs that are mistaken for impairment. These factors are considered.'],
+      ['Reviewing the stop', 'The basis for the stop and any extension of it are examined.'],
+      ['Testing analysis', 'Records and procedures are reviewed for accuracy.'],
+      ['Help for travelers', 'James explains how out-of-state drivers can manage the case.'],
+    ],
+    steps: [
+      ['Consultation', 'You explain the stop, including your travel plans and timeline.'],
+      ['Evidence request', 'Video, reports and test results are requested.'],
+      ['Analysis', 'Each part of the stop and arrest is reviewed.'],
+      ['Court representation', 'James appears on your behalf where the court allows it and tells you when your own presence is needed.'],
+      ['Resolution', 'You receive guidance on license, insurance and next steps.'],
+    ],
+    local: {
+      title: 'Loxley, I-10 and the start of Highway 59',
+      text: [
+        'From April through September, traffic exiting Interstate 10 at Loxley grows heavy with families and groups headed to the coast. Patrols are active at the interchange and along Highway 59, and many DUI and drug cases begin here.',
+        'Loxley cases may be heard in a local municipal court or in county court. James can confirm where your case is and walk you through what comes next.',
+      ],
+    },
+    faq: [
+      ['I was tired from driving all day. Can that look like impairment?', 'Fatigue can cause signs that officers associate with impairment. These factors can be important when reviewing the evidence.'],
+      ['Where will my Loxley DUI case be heard?', 'That depends on where the stop occurred and which agency made the arrest. James can confirm the court.'],
+      ['I am from out of state. Will I need to come back?', 'Requirements vary. A local lawyer can explain which appearances are necessary and how to plan for them.'],
+      ['Does a DUI arrest mean an automatic conviction?', 'No. The State must prove its case, and the evidence can be challenged. Outcomes depend on the facts.'],
+      ['Should I pay my traffic ticket from the same stop?', 'Talk with a lawyer before paying any related ticket, because it may affect your overall case.'],
+    ],
+    related: ['loxley', 'dui-defense', 'summerdale-al-dui-defense-attorney', 'criminal-defense-lawyer-in-south-baldwin-county-alabama'],
+  },
+
+  /* ------------------------------------------------------------ Misdemeanor */
+  {
+    kind: 'service',
+    parent: P,
+    slug: 'baldwin-county-misdemeanor-defense-lawyer',
+    crumb: 'Misdemeanor Defense',
+    title: 'Baldwin County Misdemeanor Defense Lawyer | James Burns',
+    description:
+      'Misdemeanor charges in Baldwin County, AL can still affect your record and job. James M. Burns defends minor charges with full attention.',
+    label: 'Baldwin County, Alabama',
+    h1: 'Baldwin County Misdemeanor Defense Lawyer',
+    sub: 'A misdemeanor is not minor when it is your record. Treat it with the attention it deserves.',
+    card: 'Defense for misdemeanor charges in municipal and district courts across Baldwin County.',
+    image: {
+      alt: 'A courthouse hallway with wooden benches and tall windows in quiet morning light',
+      icon: 'fileText',
+    },
+    flip: true,
+    introTitle: 'Lower-level charges, real consequences',
+    intro: [
+      'Misdemeanors are often described as minor, but a conviction can still appear on background checks, affect employment and licensing, and carry fines, probation or jail time. Many people facing a first misdemeanor are tempted to simply plead guilty and move on, without realizing the long-term effects.',
+      'James M. Burns represents people charged with misdemeanors throughout Baldwin County, in city courts and district court. He looks for ways to have charges dismissed or reduced, explores options that protect your record and explains each choice so you can decide with confidence.',
+    ],
+    handles: [
+      ['Lower-level assault and harassment', 'Charges arising from disputes, arguments and confrontations.'],
+      ['Theft and shoplifting', 'Lower-value property charges that can still affect background checks.'],
+      ['DUI and traffic-related misdemeanors', 'Including first-offense DUI and driving while suspended.'],
+      ['Possession of marijuana and paraphernalia', 'Small-amount drug charges that carry lasting effects.'],
+      ['Disorderly conduct and public intoxication', 'Charges common during festivals and beach season.'],
+      ['Trespass and criminal mischief', 'Allegations involving property damage or unauthorized entry.'],
+    ],
+    helps: [
+      ['Looking beyond the plea', 'James explains the consequences of a plea before you make any decision.'],
+      ['Seeking dismissal or reduction', 'He reviews the evidence for weaknesses that may support a better outcome.'],
+      ['Protecting your record', 'Options that may avoid a conviction or allow later record clearing are explored.'],
+      ['Saving you time', 'In some situations, he can handle certain court appearances for you.'],
+    ],
+    steps: [
+      ['Free consultation', 'You discuss the charge, the court date and your goals.'],
+      ['Evidence review', 'Reports, video and statements are obtained.'],
+      ['Assessment', 'James explains possible defenses and outcomes.'],
+      ['Court appearance', 'He represents you in municipal or district court.'],
+      ['Follow-up', 'You learn about any record-clearing options after the case ends.'],
+    ],
+    local: {
+      title: 'Municipal and district courts across the county',
+      text: [
+        'Baldwin County has many municipalities, from Daphne and Fairhope to Foley, Gulf Shores and Orange Beach, and many of them run their own courts for misdemeanors within city limits. Other misdemeanors go to the county’s district court.',
+        'Each court has its own schedule and practices. James knows how these courts typically operate and helps clients avoid surprises.',
+      ],
+    },
+    faq: [
+      ['Do I really need a lawyer for a misdemeanor?', 'Many people benefit from having a lawyer, especially because a conviction can affect jobs and records. A lawyer can identify options you might not know about.'],
+      ['Can a misdemeanor lead to jail time?', 'Some misdemeanors carry possible jail time, though outcomes depend on the charge, the facts and your history.'],
+      ['Will a misdemeanor stay on my record?', 'A conviction usually stays on your record unless it qualifies for later relief. Some outcomes may help avoid a conviction.'],
+      ['What is the difference between municipal and district court?', 'Municipal courts generally handle offenses within city limits, while district court handles other misdemeanors and early felony matters.'],
+      ['Can I handle my misdemeanor without going to court?', 'Sometimes a lawyer can appear for you or handle parts of the case, depending on the court and the charge.'],
+    ],
+    related: ['theft-crimes', 'assault', 'expungement', 'baldwin-county-felony-defense-lawyer'],
+  },
+
+  /* ------------------------------------------------------------ Felony */
+  {
+    kind: 'service',
+    parent: P,
+    slug: 'baldwin-county-felony-defense-lawyer',
+    crumb: 'Felony Defense',
+    title: 'Baldwin County Felony Defense Lawyer | James Burns',
+    description:
+      'Facing a felony charge in Baldwin County, AL? James M. Burns defends serious cases from the first hearing through circuit court.',
+    label: 'Baldwin County, Alabama',
+    h1: 'Baldwin County Felony Defense Lawyer',
+    sub: 'A felony charge can change the course of a life. Your defense should start immediately.',
+    card: 'Defense for serious felony charges, from the first appearance through circuit court.',
+    image: {
+      alt: 'A gavel resting on a sound block on a polished wooden bench in an empty courtroom',
+      icon: 'gavel',
+    },
+    introTitle: 'Serious charges need serious preparation',
+    intro: [
+      'A felony charge brings the possibility of prison, lasting restrictions and consequences that reach into employment, housing and civil rights. Felony cases are more complex than misdemeanors and often involve extensive evidence, multiple hearings and significant negotiation.',
+      'James M. Burns has more than 20 years of practice, beginning with criminal litigation for the State of Florida from 1996 to 1999. He uses that experience to anticipate how prosecutors build cases and to prepare a defense from the earliest hearings through trial if necessary.',
+    ],
+    handles: [
+      ['Serious drug charges', 'Including possession with intent, distribution and trafficking allegations.'],
+      ['Felony assault', 'Cases involving claims of serious injury or a weapon.'],
+      ['Burglary and property felonies', 'Allegations involving homes, businesses and higher-value property.'],
+      ['Firearm-related felonies', 'Charges involving possession or use of a weapon.'],
+      ['Felony DUI', 'Cases involving multiple prior offenses or serious injury.'],
+      ['Probation and repeat-offense issues', 'Cases where prior history increases the stakes.'],
+    ],
+    helps: [
+      ['Early hearing strategy', 'Preliminary hearings and bond hearings are used to learn about and challenge the case.'],
+      ['Comprehensive investigation', 'Evidence, witnesses and forensic findings are reviewed in depth.'],
+      ['Motions practice', 'Legal challenges are filed where supported by the facts and law.'],
+      ['Trial readiness', 'Cases are prepared as though they may go to trial, which strengthens every negotiation.'],
+    ],
+    steps: [
+      ['Urgent consultation', 'You discuss the charge, bond and upcoming dates.'],
+      ['Early hearings', 'James prepares for bond and preliminary hearings.'],
+      ['Discovery and investigation', 'Evidence is gathered and analyzed.'],
+      ['Motions and negotiation', 'Legal challenges and discussions with prosecutors proceed.'],
+      ['Trial or resolution', 'The case resolves through negotiation or trial.'],
+    ],
+    local: {
+      title: 'Felony cases in Baldwin County circuit court',
+      text: [
+        'Felony cases in Baldwin County typically begin with an arrest and early hearings in district court before moving to circuit court. The process can involve grand jury proceedings, arraignment and multiple pretrial dates.',
+        'James knows the local judges, prosecutors and lawyers who handle felony cases and can help you understand how the process tends to unfold.',
+      ],
+    },
+    faq: [
+      ['What is the difference between a felony and a misdemeanor?', 'Felonies are more serious offenses with greater potential penalties and long-term consequences. The classification depends on the specific charge.'],
+      ['How long do felony cases take?', 'Felony cases often take months or longer, depending on the complexity, evidence and court schedule.'],
+      ['Can a felony be reduced to a misdemeanor?', 'In some cases, negotiation or weaknesses in the evidence may lead to a reduced charge. Results depend on the facts of each case.'],
+      ['Will I lose my right to vote or own firearms?', 'Certain felony convictions can affect these rights. These consequences should be considered before any decision.'],
+      ['What should I do if I am under investigation?', 'Contact a lawyer before speaking with investigators. Early advice can help protect your rights.'],
+    ],
+    related: ['preliminary-hearings', 'drug-trafficking', 'arson', 'gun-crimes'],
+  },
+
+  /* ------------------------------------------------------------ Drug Trafficking (county) */
+  {
+    kind: 'service',
+    parent: P,
+    slug: 'baldwin-county-drug-trafficking-lawyer',
+    crumb: 'Baldwin County Drug Trafficking',
+    title: 'Baldwin County Drug Trafficking Lawyer | James Burns',
+    description:
+      'Drug trafficking arrests on I-10, I-65 and Highway 59 in Baldwin County, AL. James M. Burns defends interstate and local trafficking cases.',
+    label: 'Baldwin County, Alabama',
+    h1: 'Baldwin County Drug Trafficking Lawyer',
+    sub: 'Interstate corridors and coastal traffic bring many trafficking cases to Baldwin County courts.',
+    card: 'Defense for trafficking cases from interstate stops, local investigations and coastal routes.',
+    image: {
+      alt: 'The exterior of a county justice center with steps and columns at golden hour',
+      icon: 'briefcase',
+    },
+    flip: true,
+    introTitle: 'Where interstate stops become county cases',
+    intro: [
+      'Baldwin County sits along Interstate 10 between Mobile and Pensacola, with Interstate 65 and Highway 59 carrying traffic south toward the coast. These corridors are heavily patrolled, and many drug trafficking cases filed in Baldwin County begin with a traffic stop involving someone just passing through.',
+      'James M. Burns defends trafficking cases arising from these interstate stops as well as local investigations. Having practiced in both Florida and Alabama, he understands the cross-state travel patterns common in these cases and what clients from out of state need to know.',
+    ],
+    handles: [
+      ['Interstate 10 stops', 'Trafficking cases from traffic stops between Mobile and the Florida line.'],
+      ['I-65 and Highway 59 corridor cases', 'Stops on the routes connecting the interstate to the coast.'],
+      ['Canine sniff searches', 'Cases involving drug-detection dogs and extended traffic stops.'],
+      ['Local investigation cases', 'Trafficking charges from undercover work, informants or warrants.'],
+      ['Out-of-state defendants', 'Help for people charged while traveling through Alabama.'],
+      ['Forfeiture issues', 'Claims against cash, vehicles or other property connected to a case.'],
+    ],
+    helps: [
+      ['Analyzing the length of the stop', 'Whether a stop was extended without legal justification can be a key issue.'],
+      ['Evaluating canine searches', 'Dog training, handling and behavior are reviewed where relevant.'],
+      ['Testing the evidence', 'Weight, lab analysis and chain of custody are examined carefully.'],
+      ['Supporting out-of-state clients', 'James explains how to manage a serious case from a distance.'],
+    ],
+    steps: [
+      ['Immediate consultation', 'You or your family explain the arrest and the bond situation.'],
+      ['Bond and early hearings', 'James addresses release conditions and early court dates.'],
+      ['Discovery', 'Video, reports, lab results and canine records are requested.'],
+      ['Motions and negotiation', 'Legal challenges are filed where supported, and options are discussed.'],
+      ['Resolution', 'The case moves toward a negotiated outcome or trial.'],
+    ],
+    local: {
+      title: 'Interstate traffic and beach season',
+      text: [
+        'Interstate 10 carries steady traffic year-round, and from April through September, Interstate 65 and Highway 59 add a surge of beach travelers heading to Gulf Shores and Orange Beach. Enforcement increases on these routes during busy periods.',
+        'Trafficking cases are serious matters that typically move to circuit court. James knows the local prosecutors and judges and how they approach these cases.',
+      ],
+    },
+    faq: [
+      ['Can police extend a traffic stop to wait for a drug dog?', 'There are limits on how long a stop can be extended without justification. Whether those limits were respected depends on the facts.'],
+      ['I was arrested while driving through Alabama. Where will my case be?', 'Cases from Baldwin County roads are generally heard in Baldwin County courts. James can explain the process.'],
+      ['Can the State take my car?', 'Property connected to an alleged drug offense may be subject to forfeiture in a separate proceeding. These claims should be addressed promptly.'],
+      ['What if I did not know drugs were in the vehicle?', 'Knowledge is an important element. Rental cars, borrowed vehicles and passengers can all raise questions about who knew what.'],
+      ['How can my family help?', 'Family members can help by gathering information, arranging bond and contacting a lawyer. Avoid discussing the case on recorded jail calls.'],
+    ],
+    related: ['drug-trafficking', 'baldwin-county-felony-defense-lawyer', 'loxley-al-dui-defense-attorney', 'preliminary-hearings'],
+  },
+
+  /* ------------------------------------------------------------ Alabama Expungement */
+  {
+    kind: 'service',
+    parent: P,
+    slug: 'alabama-expungement-lawyer-record-clearing',
+    crumb: 'Alabama Record Clearing',
+    title: 'Alabama Expungement Lawyer | Record Clearing | James Burns',
+    description:
+      'Record clearing in Alabama for people with old Baldwin County charges, including those who have moved away. James M. Burns reviews eligibility.',
+    label: 'Alabama Record Clearing',
+    h1: 'Alabama Expungement Lawyer and Record Clearing',
+    sub: 'Whether you still live here or moved away years ago, an old Alabama record may be worth revisiting.',
+    card: 'Record clearing for Alabama charges, including help for people who now live in another state.',
+    image: {
+      alt: 'A person’s hands sorting neatly stacked paperwork into folders at a kitchen table',
+      icon: 'fileCheck',
+    },
+    introTitle: 'Old records, new opportunities',
+    intro: [
+      'Many people with old Alabama charges have moved on with their lives, sometimes to other states, only to find that a decades-old arrest still appears on background checks. Others were visitors charged during a vacation years ago and never realized the record remained.',
+      'James M. Burns helps people review their Alabama records and determine whether any entries may be eligible for expungement or other relief. He explains the process clearly, gathers the necessary documents and handles the filing, including for clients who live outside Alabama.',
+    ],
+    handles: [
+      ['Records from past visits', 'Charges from vacations or trips through Baldwin County that still appear on checks.'],
+      ['Out-of-state clients', 'Help for people who now live elsewhere but have Alabama records.'],
+      ['Multiple-case histories', 'Reviewing several older cases to see which may qualify.'],
+      ['Employment and housing concerns', 'Record relief to improve opportunities for work and housing.'],
+      ['Professional licensing', 'Addressing records that may affect licensing applications.'],
+      ['Clarifying what appears', 'Identifying what is on your record before deciding how to proceed.'],
+    ],
+    helps: [
+      ['Remote-friendly process', 'Much of the work can often be handled without you traveling to Alabama.'],
+      ['Thorough records search', 'James gathers court records to confirm how each case ended.'],
+      ['Honest eligibility advice', 'You will know which records may qualify and which likely will not.'],
+      ['Complete filings', 'Petitions are prepared carefully to reduce delays.'],
+    ],
+    steps: [
+      ['Initial conversation', 'You share what you know about your Alabama record.'],
+      ['Records retrieval', 'Court and arrest records are obtained and reviewed.'],
+      ['Eligibility review', 'Each record is evaluated for possible relief.'],
+      ['Petition filing', 'The petition is prepared and filed with the proper court.'],
+      ['Order and follow-up', 'Once a decision is issued, you learn how agencies update their records.'],
+    ],
+    local: {
+      title: 'Baldwin County records and visitors from afar',
+      text: [
+        'Because Baldwin County hosts so many visitors, it has many records belonging to people who now live in other states. Those individuals often do not know how to begin addressing an old Alabama record from a distance.',
+        'James understands local court procedures and can guide clients through the process, whether they live down the road or across the country.',
+      ],
+    },
+    faq: [
+      ['Can I clear an Alabama record if I live in another state?', 'Often, yes. Much of the process can be handled through a lawyer, though some situations may require additional steps.'],
+      ['How do I know what is on my Alabama record?', 'A records search can identify arrests and charges. James can help you understand what appears and why.'],
+      ['Are all Alabama charges eligible for expungement?', 'No. Eligibility depends on the type of charge, how it ended and other factors. Each record must be reviewed individually.'],
+      ['Will I need to attend a hearing?', 'Some petitions are decided without a hearing. If one is needed, you will be told in advance what to expect.'],
+      ['What does expungement change?', 'An expungement order generally restricts access to the records it covers. Private background check companies may take time to update.'],
+    ],
+    related: ['expungement', 'baldwin-county-misdemeanor-defense-lawyer', 'theft-crimes', 'criminal-defense'],
+  },
+
+  /* ------------------------------------------------------------ South Baldwin */
+  {
+    kind: 'service',
+    parent: P,
+    slug: 'criminal-defense-lawyer-in-south-baldwin-county-alabama',
+    crumb: 'South Baldwin County Defense',
+    title: 'South Baldwin County, AL Criminal Defense | James Burns',
+    description:
+      'Criminal defense across south Baldwin County, AL, from Foley to Gulf Shores and Orange Beach. Help for local residents and visitors alike.',
+    label: 'South Baldwin County',
+    h1: 'Criminal Defense Lawyer in South Baldwin County, Alabama',
+    sub: 'From Foley to the Gulf, south Baldwin has its own kinds of cases. Get a lawyer who knows them.',
+    card: 'Criminal defense across Foley, Gulf Shores, Orange Beach and the rest of south Baldwin County.',
+    image: {
+      use: 'img:highway-59-patrol',
+      alt: 'A patrol car with lights on parked beside a pine-lined coastal highway at dusk',
+      icon: 'map',
+    },
+    flip: true,
+    introTitle: 'Defense for the coastal communities',
+    intro: [
+      'South Baldwin County includes Foley, Gulf Shores, Orange Beach and the surrounding communities, where year-round residents live alongside seasonal workers, retirees and millions of visitors. That mix creates a wide range of criminal cases, from DUI and drug charges to assault, theft and probation issues.',
+      'James M. Burns represents clients throughout south Baldwin County. He understands the seasonal rhythms of the area, the roads that lead to the coast and the local courts where cases are heard, and he uses that knowledge to guide clients through every step of their case.',
+    ],
+    handles: [
+      ['DUI and traffic-related charges', 'Stops on Highway 59, the Foley Beach Express and coastal roads.'],
+      ['Drug possession and distribution', 'Charges from traffic stops, rentals and local investigations.'],
+      ['Assault and disorderly conduct', 'Incidents at bars, festivals and crowded beach areas.'],
+      ['Theft and property crimes', 'Shoplifting at outlets and theft involving rentals or boats.'],
+      ['Probation violations', 'Help for people under supervision who are facing violation allegations.'],
+      ['Charges against seasonal workers', 'Cases involving people working in hospitality and tourism.'],
+    ],
+    helps: [
+      ['Seasonal understanding', 'James knows how beach season affects enforcement and court calendars.'],
+      ['Multiple court systems', 'He helps clients navigate city and county courts across the area.'],
+      ['Visitor support', 'Out-of-state clients receive clear guidance on what their case requires.'],
+      ['Local perspective', 'His familiarity with the people who work in these courts helps set realistic expectations.'],
+    ],
+    steps: [
+      ['Consultation', 'You explain the charge and share your paperwork.'],
+      ['Determining the court', 'James confirms which court has your case and what it requires.'],
+      ['Evidence review', 'Reports, video and other evidence are gathered.'],
+      ['Strategy and court', 'You decide on a path, and James represents you at hearings.'],
+      ['Resolution', 'After the case ends, you receive guidance on next steps.'],
+    ],
+    local: {
+      title: 'Seasonal life on the south Baldwin coast',
+      text: [
+        'From April through September, south Baldwin County’s population swells with visitors, and Highway 59, the Foley Beach Express and Perdido Beach Boulevard fill with traffic. Enforcement increases during this period, and courts see more cases from people who live elsewhere.',
+        'Year-round residents face their own challenges, from seasonal work schedules to long commutes. James understands these realities and how they affect clients’ cases.',
+      ],
+    },
+    faq: [
+      ['Which court will hear my south Baldwin case?', 'That depends on where the incident occurred and which agency was involved. Many cities have municipal courts, while other cases go to county courts.'],
+      ['I work seasonally. Can my court dates be scheduled around work?', 'Courts set their own schedules, but a lawyer can sometimes request scheduling accommodations or handle certain appearances.'],
+      ['Do visitors get treated differently in court?', 'Visitors are subject to the same laws, but practical issues like travel can affect how a case is managed.'],
+      ['What areas do you serve in south Baldwin County?', 'James represents clients in Foley, Gulf Shores, Orange Beach and the surrounding communities.'],
+      ['Can I meet with you if I live out of town?', 'Yes. Consultations can often take place by phone or video.'],
+    ],
+    related: ['foley-al-dui-defense-lawyer', 'gulf-shores-al-dui-defense-attorney', 'orange-beach-al-dui-defense-attorney', 'foley-al-drug-crimes-lawyer'],
+  },
+];

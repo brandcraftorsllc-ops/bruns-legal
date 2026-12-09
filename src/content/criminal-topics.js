@@ -1,2 +1,4 @@
-// Filled in a later phase.
-export default [];
+import a from './criminal-topics-a.js';
+import b from './criminal-topics-b.js';
+
+export default [...a, ...b];
