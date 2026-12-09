@@ -67,7 +67,6 @@ const familyLawLabels = [
   'Divorce Modifications',
   'Paternity Law',
   'Property Division',
-  // 'Military Divorce',  // Removed at the client's request. Do not add it back.
 ];
 
 export const criminalDefenseItems = criminalDefenseLabels.map((label) => ({
