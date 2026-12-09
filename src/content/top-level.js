@@ -100,11 +100,13 @@ const areasOverview = {
   intro: [
     'Baldwin County stretches from the quiet bayfront streets of Fairhope and Daphne to the busy beaches of Gulf Shores and Orange Beach, with farm towns like Summerdale, Robertsdale and Loxley in between. Each community is different, and so are the legal issues people bring to the office.',
     'James M. Burns represents residents and visitors in all of these places. Choose a city below to learn about the matters he handles most often there, the local landmarks you may know, and the practice pages most relevant to that area.',
+    'Do not see your town listed? The office also helps people in the other towns and rural communities spread across Baldwin County. If your matter is in Baldwin County, a short call is the easiest way to find out how James can help.',
   ],
   local: {
     title: 'One county, many kinds of cases',
     text: [
       'On the Eastern Shore, many clients come to the office with divorce, custody and other family matters, often involving homes, businesses and retirement savings. Along Highway 59 and on the coast, the mix shifts toward DUI stops, drug charges and other criminal matters, especially during the busy months from April through September, when beach traffic fills the highway.',
+      'Many clients also find that their legal matters cross town lines. A divorce filed by a Daphne family may involve a rental condo in Gulf Shores, and a DUI stop in Loxley may involve a driver who lives in Fairhope. Because James practices across the whole county, he can follow a case wherever it leads without handing it off.',
       'Wherever your case begins, the same approach applies: a careful look at the facts, honest advice about your options and steady representation from the first call until the matter is resolved. If you live outside Alabama and were charged while visiting, the office can explain what your case may require from you.',
     ],
   },

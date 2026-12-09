@@ -1,0 +1,227 @@
+ATTORNEY REVIEW BEFORE LAUNCH
+James M. Burns, Attorney at Law (www.foleydefenselawyers.com)
+=================================================================
+
+Purpose: every inner page was written to stay general. No statutes, penalty
+ranges, fines, blood-alcohol numbers or deadlines are cited, and outcomes are
+described as depending on the facts. The statements below still describe Alabama
+law or local practice and should be confirmed by James before the pages go live.
+Content lives in src/content/*.js (one object per page; search for the slug).
+
+ITEMS THAT AFFECT THE WHOLE SITE
+- Phone, email and office address are still the site's existing placeholders
+  ((251) 000-0000, email@example.com, "Office address") in src/data/site.js.
+  They appear in every hero, CTA band and footer. Structured data deliberately
+  omits them until real values exist.
+- "Alberta" (/areas-we-serve/alberta) is kept exactly as supplied. The Baldwin
+  County town near Foley is spelled ELBERTA; Alberta, Alabama is in Wilcox County.
+  Please confirm the intended town. If it is Elberta, rename the label in
+  src/data/navigation.js (locations) and the page in src/content/locations.js;
+  the old URL can be added to the redirects list.
+- Free consultation: stated on many pages ("the first consultation is free").
+  Confirm this applies to every practice area, including personal injury and
+  wills and probate.
+- Court structure statements used on many pages: cases may begin in a city
+  (municipal) court or in Baldwin County district court; felonies typically move
+  from district court to circuit court; Daphne, Fairhope, Foley, Gulf Shores,
+  Orange Beach, Summerdale, Robertsdale and Loxley are described as possibly
+  having municipal courts. Please confirm each city actually operates one.
+- "Out-of-state clients may not need to attend every court date" (several DUI,
+  drug and visitor pages): confirm this is accurate to describe generally.
+- The Contact page response-time note makes no promise; confirm wording.
+
+CRIMINAL DEFENSE HUB  /practice-areas/criminal-defense
+- Criminal cases "can move through municipal courts, district court and circuit
+  court."
+- FAQ: jail calls are usually recorded.
+
+ARSON  .../criminal-defense/arson
+- Residential (dwelling) fires are "often charged at a more serious level."
+- Insurer may delay or deny a claim after an arson accusation.
+- Retaining an independent fire investigator "when appropriate."
+
+ASSAULT  .../criminal-defense/assault
+- Alabama generally charges what people call "battery" as assault; degree depends
+  on injury and whether a weapon is alleged.
+- Assault on police officers, medical workers and other protected roles is
+  treated more seriously.
+- Prosecutor, not the alleged victim, decides whether a case continues.
+
+DOMESTIC VIOLENCE  .../criminal-defense/domestic-violence
+- Release conditions may bar returning home or contact.
+- Protective orders are usually a separate proceeding.
+- Certain convictions and orders can affect firearm rights under state and
+  federal law.
+- Allegations of family violence can be considered in custody decisions.
+
+DRUG CRIMES  .../criminal-defense/drug-crimes
+- Recreational marijuana is not legal in Alabama; a limited medical cannabis
+  program exists.
+- Illegally obtained evidence may be excluded.
+- Some drug convictions can affect driving privileges.
+
+DRUG TRAFFICKING  .../criminal-defense/drug-trafficking
+- Trafficking is often based on the amount of a substance, without proof of a
+  sale.
+- Cases are typically heard in circuit court after early proceedings.
+- Property may be subject to a separate forfeiture process.
+
+DUI DEFENSE  .../criminal-defense/dui-defense
+- A DUI arrest can trigger a license process separate from the criminal case,
+  and some license-related deadlines can arrive quickly (no number given).
+- Refusing a test has its own consequences, including possible license action.
+- Most first and second DUI charges are misdemeanors; multiple priors can lead
+  to more serious charges.
+- Underage DUI "follows different rules."
+
+EXPUNGEMENT  .../criminal-defense/expungement
+- Alabama allows some records to be expunged depending on the charge and outcome.
+- Dismissed charges do not disappear automatically.
+- Some limited categories of convictions may qualify; many do not.
+- Some petitions are decided without a hearing; objections may lead to one.
+
+GUN CRIMES  .../criminal-defense/gun-crimes
+- "Alabama's rules for carrying in vehicles have changed in recent years."
+- Some firearm cases can be prosecuted federally.
+- Certain convictions restrict future firearm possession.
+
+MINOR IN POSSESSION  .../criminal-defense/minor-in-possession
+- Underage alcohol charges can create a record; some can affect a license.
+- Courts may consider education programs in some cases.
+
+PRELIMINARY HEARINGS  .../criminal-defense/preliminary-hearings
+- In many felony cases a judge decides at a preliminary hearing whether there is
+  enough evidence to proceed; the defendant usually does not testify.
+- Hearing can sometimes be waived; felony cases often begin in district court.
+
+PROBATION VIOLATIONS  .../criminal-defense/probation-violations
+- Revocation hearings are less formal than trials and the standard of proof is
+  usually lower.
+- A new charge can be the basis for a violation before it is resolved.
+- Courts may modify probation conditions in some cases.
+
+SEX CRIMES  .../criminal-defense/sex-crimes
+- Some convictions carry registration requirements.
+- Forensic testing can lengthen these cases.
+
+THEFT CRIMES  .../criminal-defense/theft-crimes
+- The value of property affects the level of the charge.
+- Theft generally requires intent; returning property does not end a case.
+
+FAIRHOPE CRIMINAL DEFENSE  .../criminal-defense/fairhope-al-criminal-defense-lawyer
+- Fairhope municipal court for in-city charges; some licensing boards have
+  reporting rules.
+- Mentions Fairhope Avenue and Scenic 98.
+
+DAPHNE CRIMINAL DEFENSE  .../criminal-defense/daphne-al-criminal-defense-lawyer
+- Daphne municipal court; I-10, the Causeway and Highway 98 as stop locations.
+
+GULF SHORES DUI  .../criminal-defense/gulf-shores-al-dui-defense-attorney
+- Impaired-driving laws may apply to golf carts and similar vehicles.
+- An Alabama DUI may affect an out-of-state license (states share information).
+
+ORANGE BEACH DUI  .../criminal-defense/orange-beach-al-dui-defense-attorney
+- Alabama law addresses impaired operation of boats (BUI).
+- Flora-Bama incidents may involve Alabama or Florida authorities.
+
+FOLEY DRUG CRIMES  .../criminal-defense/foley-al-drug-crimes-lawyer
+- Searches need consent or probable cause (general); consent can be examined.
+- FAQ mentions cases possibly being heard in Foley or Bay Minette.
+
+FOLEY DUI  .../criminal-defense/foley-al-dui-defense-lawyer
+- A DUI can carry additional consequences for commercial license holders, even in
+  a personal vehicle.
+
+SUMMERDALE DUI  .../criminal-defense/summerdale-al-dui-defense-attorney
+- Speed limits change along Highway 59 through town.
+
+ROBERTSDALE DRUG CRIMES  .../criminal-defense/robertsdale-al-drug-crimes-lawyer
+- Rules for searching farms and outbuildings depend on consent and exceptions.
+
+LOXLEY DUI  .../criminal-defense/loxley-al-dui-defense-attorney
+- Paying a related traffic ticket may count as a conviction (Loxley location
+  page FAQ as well).
+
+MISDEMEANOR DEFENSE  .../criminal-defense/baldwin-county-misdemeanor-defense-lawyer
+- Municipal courts handle in-city offenses; district court handles other
+  misdemeanors and early felony matters; a lawyer can sometimes appear for you.
+
+FELONY DEFENSE  .../criminal-defense/baldwin-county-felony-defense-lawyer
+- Process may involve grand jury proceedings and arraignment in circuit court.
+- Certain felony convictions can affect voting and firearm rights.
+
+BALDWIN COUNTY DRUG TRAFFICKING  .../criminal-defense/baldwin-county-drug-trafficking-lawyer
+- Limits on extending a traffic stop to wait for a drug dog.
+
+ALABAMA EXPUNGEMENT / RECORD CLEARING  .../criminal-defense/alabama-expungement-lawyer-record-clearing
+- Much of the process can often be handled without the client traveling to
+  Alabama.
+
+SOUTH BALDWIN COUNTY  .../criminal-defense/criminal-defense-lawyer-in-south-baldwin-county-alabama
+- A lawyer can sometimes request scheduling accommodations.
+
+FAMILY LAW HUB  /practice-areas/family-law
+- A lawyer can represent only one spouse; agreements are reviewed by a judge.
+
+FAIRHOPE HIGH ASSET DIVORCE  .../family-law/fairhope-al-high-asset-divorce-lawyer
+- Alabama aims for a fair (not necessarily equal) division; inheritances may be
+  treated differently; prenuptial agreements may affect the divorce.
+
+DAPHNE CHILD CUSTODY  .../family-law/daphne-al-child-custody-lawyer
+- Courts focus on the child's welfare (the phrase "best interests" was avoided
+  per the content rules; confirm wording is acceptable); a child's preference may
+  be considered depending on age and maturity; orders can be modified.
+
+ALIMONY  .../family-law/alimony
+- Alimony is not automatic; some types may be modified; remarriage often affects
+  certain types of support.
+
+CHILD CUSTODY  .../family-law/child-custody
+- Legal vs. physical custody definitions; mothers do not automatically get
+  custody; moving with a child can require notice and court involvement.
+
+CHILD RELOCATION  .../family-law/child-relocation
+- "Alabama has specific rules about notice and objections when a parent plans to
+  relocate with a child" (no statute or distance cited).
+
+CHILD SUPPORT  .../family-law/child-support
+- Alabama uses guidelines based on both parents' incomes and certain expenses;
+  support may be modified after a significant change.
+
+DIVORCE  .../family-law/divorce
+- There may be a waiting period before a divorce can be finalized (no length
+  given); Alabama allows no-fault grounds; a divorce can proceed without the
+  other spouse's agreement.
+
+DIVORCE MODIFICATIONS  .../family-law/divorce-modifications
+- Modifications usually require a significant change in circumstances; property
+  division is generally final; agreed changes should be court-approved.
+
+PATERNITY LAW  .../family-law/paternity-law
+- Paternity generally must be established before support can be ordered against
+  a father; a hospital acknowledgment can have legal effect.
+
+PROPERTY DIVISION  .../family-law/property-division
+- Fair, not always equal, division; retirement accounts may need special orders.
+
+PERSONAL INJURY  /practice-areas/personal-injury
+- Alabama sets time limits for injury claims (no deadline given).
+- "Fault rules can significantly affect injury claims in Alabama" (Alabama's
+  contributory negligence rule is not named; confirm the wording).
+- Fees: "James will explain how fees would work"; no contingency terms stated.
+- The homepage panel says the firm "has significant experience in personal
+  injury cases"; the new page makes no experience claim. Confirm both.
+
+WILLS & PROBATE  /practice-areas/wills-probate
+- Estates are generally handled in the probate court of the county where the
+  person lived; some property passes outside probate; a will from another state
+  may be valid but should be reviewed.
+
+LOCATION PAGES  /areas-we-serve/*
+- Landmark descriptions: Fairhope Pier at the foot of Fairhope Avenue; "Mobile
+  Bay Yacht Club" (name and location to confirm; the card shows a generic photo
+  of sailboats on Mobile Bay); The Hangout at the end of Highway 59; Flora-Bama on
+  the Alabama-Florida line east of Orange Beach; The Wharf on the Intracoastal
+  Waterway; Perdido Pass; OWA in Foley; the Loxley Civic Center.
+- Each page repeats the municipal / county court statements above.
+- Practice focus per city follows the client brief.

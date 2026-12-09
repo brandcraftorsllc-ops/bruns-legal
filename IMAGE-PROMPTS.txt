@@ -1,0 +1,167 @@
+IMAGE PROMPTS FOR THE INNER PAGES
+James M. Burns, Attorney at Law (www.foleydefenselawyers.com)
+=================================================================
+
+HOW TO ADD AN IMAGE
+- Target folder for every file below:  src/assets/page-images/
+- Save the image with the exact filename listed (lowercase). .jpg is preferred;
+  .jpeg, .png, .webp and .avif also work with the same base name.
+- No code change is needed. The next build (or the dev server) picks the file up
+  automatically through Vite's glob import in src/components/PageImage.jsx, and
+  the navy-and-gold placeholder panel for that page disappears.
+- Side images are shown at 3:2 landscape. Export at least 1800 x 1200 px.
+  Keep the subject near the centre: the frame is cropped with object-fit: cover.
+- Page heroes are a solid navy band with a breadcrumb (same as the About page
+  style without a photo), so no 16:9 hero images are required.
+- A file dropped into the folder also REPLACES a reused project image for that
+  page, so the optional upgrades at the end work the same way.
+
+SHARED ENDING FOR EVERY PROMPT (already appended to each prompt below)
+"Realistic, high quality professional photograph, natural light, shallow depth of
+field. No text, no logos, no watermarks, no readable documents, no distorted hands
+or faces, no military themes, no graphic violence, no drugs or cash, no weapons
+pointed at anyone, no identifiable minors or victims."
+
+-----------------------------------------------------------------
+REQUIRED: 16 IMAGES (these pages currently show the placeholder panel)
+-----------------------------------------------------------------
+
+1. arson.jpg
+   Page: /practice-areas/criminal-defense/arson
+   Aspect: 3:2 landscape (1800 x 1200)
+   Prompt: An empty, quiet Southern courtroom in soft morning light, warm oak judge's
+   bench and counsel tables, rows of wooden gallery benches, a subtle sense of
+   calm and fairness, warm neutral tones. Realistic, high quality professional
+   photograph, natural light, shallow depth of field. No text, no logos, no
+   watermarks, no readable documents, no distorted hands or faces, no military
+   themes, no graphic violence, no drugs or cash, no weapons pointed at anyone,
+   no identifiable minors or victims.
+
+2. expungement.jpg
+   Page: /practice-areas/criminal-defense/expungement
+   Aspect: 3:2 landscape (1800 x 1200)
+   Prompt: A closed manila file folder and a fountain pen resting on a clean walnut
+   desk beside a window, soft morning light, a fresh-start mood, uncluttered and
+   calm, warm neutral palette. [Shared ending.]
+
+3. alabama-expungement-lawyer-record-clearing.jpg
+   Page: /practice-areas/criminal-defense/alabama-expungement-lawyer-record-clearing
+   Aspect: 3:2 landscape (1800 x 1200)
+   Prompt: Close-up of an adult's hands sorting neatly stacked blank paperwork into
+   labeled-free folders at a bright kitchen table, a coffee mug and reading
+   glasses nearby, hopeful daylight, faces not shown. [Shared ending.]
+
+4. baldwin-county-misdemeanor-defense-lawyer.jpg
+   Page: /practice-areas/criminal-defense/baldwin-county-misdemeanor-defense-lawyer
+   Aspect: 3:2 landscape (1800 x 1200)
+   Prompt: A quiet courthouse hallway with polished floors, wooden benches and tall
+   windows letting in morning light, no people or only a distant blurred figure,
+   calm and orderly atmosphere. [Shared ending.]
+
+5. baldwin-county-felony-defense-lawyer.jpg
+   Page: /practice-areas/criminal-defense/baldwin-county-felony-defense-lawyer
+   Aspect: 3:2 landscape (1800 x 1200)
+   Prompt: A wooden judge's gavel resting on its sound block on a polished bench in
+   an empty courtroom, dramatic but warm side light, law books softly out of
+   focus behind. [Shared ending.]
+
+6. baldwin-county-drug-trafficking-lawyer.jpg
+   Page: /practice-areas/criminal-defense/baldwin-county-drug-trafficking-lawyer
+   Aspect: 3:2 landscape (1800 x 1200)
+   Prompt: The exterior of a modern county justice center with wide steps and
+   columns at golden hour, Gulf Coast landscaping with live oaks and palms,
+   clear sky, no people. [Shared ending.]
+
+7. gun-crimes.jpg
+   Page: /practice-areas/criminal-defense/gun-crimes
+   Aspect: 3:2 landscape (1800 x 1200)
+   Prompt: A classic Southern county courthouse with white columns and a clock
+   tower under a clear blue sky, framed by live oaks, symbolic of due process.
+   Do not show any firearm. [Shared ending.]
+
+8. minor-in-possession.jpg
+   Page: /practice-areas/criminal-defense/minor-in-possession
+   Aspect: 3:2 landscape (1800 x 1200)
+   Prompt: An attorney in a suit seen across a desk in a bright law office, speaking
+   with a middle-aged parent and a young adult who are seen only from behind
+   and are not identifiable, reassuring and supportive mood, no alcohol shown.
+   [Shared ending.]
+
+9. probation-violations.jpg
+   Page: /practice-areas/criminal-defense/probation-violations
+   Aspect: 3:2 landscape (1800 x 1200)
+   Prompt: A wall calendar with blank date squares and a leather planner with a pen
+   on a tidy desk, soft daylight, symbolizing appointments and responsibilities,
+   no readable writing. [Shared ending.]
+
+10. sex-crimes.jpg
+    Page: /practice-areas/criminal-defense/sex-crimes
+    Aspect: 3:2 landscape (1800 x 1200)
+    Prompt: A lawyer's desk with closed legal case files, reading glasses and a pen
+    under a brass desk lamp in a quiet office, neutral and dignified, nobody in
+    the frame. [Shared ending.]
+
+11. theft-crimes.jpg
+    Page: /practice-areas/criminal-defense/theft-crimes
+    Aspect: 3:2 landscape (1800 x 1200)
+    Prompt: A blank paper receipt, a small notepad and a pair of reading glasses on
+    a wooden counter, softly lit, symbolic of reviewing the details of a case,
+    no store branding. [Shared ending.]
+
+12. alimony.jpg
+    Page: /practice-areas/family-law/alimony
+    Aspect: 3:2 landscape (1800 x 1200)
+    Prompt: A calculator, a notepad and blank household budget sheets on a kitchen
+    table in warm natural light, a cup of coffee nearby, calm and practical mood,
+    no money visible. [Shared ending.]
+
+13. child-relocation.jpg
+    Page: /practice-areas/family-law/child-relocation
+    Aspect: 3:2 landscape (1800 x 1200)
+    Prompt: Neatly packed, unlabeled moving boxes stacked in a sunlit living room
+    beside a large window, a rolled rug and a houseplant, hopeful but
+    bittersweet mood, no people. [Shared ending.]
+
+14. child-support.jpg
+    Page: /practice-areas/family-law/child-support
+    Aspect: 3:2 landscape (1800 x 1200)
+    Prompt: A child's school backpack and lunchbox resting on a kitchen chair in
+    morning light, suggesting everyday family needs, no child present.
+    [Shared ending.]
+
+15. paternity-law.jpg
+    Page: /practice-areas/family-law/paternity-law
+    Aspect: 3:2 landscape (1800 x 1200)
+    Prompt: Close-up of an adult man's hand gently holding a small child's hand while
+    walking outdoors in warm golden light, only the hands visible, no faces.
+    [Shared ending.]
+
+16. alberta.jpg
+    Page: /areas-we-serve/alberta (and the Alberta card on /areas-we-serve)
+    Aspect: 3:2 landscape (1800 x 1200)
+    Preferred: a real photo of the community supplied by the client, saved as
+    alberta.jpg. If generated instead:
+    Prompt: A quiet rural two-lane road in south Alabama lined with longleaf pines
+    and open farmland at golden hour, a small white country church in the
+    distance, peaceful small-community feel. [Shared ending.]
+    (Note: also see ATTORNEY-REVIEW.txt about the spelling Alberta vs. Elberta.)
+
+-----------------------------------------------------------------
+OPTIONAL UPGRADES (these pages already reuse an existing image)
+-----------------------------------------------------------------
+
+17. personal-injury.jpg
+    Page: /practice-areas/personal-injury (currently reuses the homepage
+    personal-injury-bg stock photo of a treatment table)
+    Aspect: 3:2 landscape (1800 x 1200)
+    Prompt: An attorney in a suit listening attentively to a client with an arm
+    sling in a bright law office, a legal pad on the desk, client seen in
+    three-quarter view from behind, compassionate mood. [Shared ending.]
+
+18. domestic-violence.jpg
+    Page: /practice-areas/criminal-defense/domestic-violence (currently reuses
+    the homepage practice-domestic-violence stock photo of a police car)
+    Aspect: 3:2 landscape (1800 x 1200)
+    Prompt: A blank protective-order style document and a pen on a desk in soft
+    window light beside a closed folder, quiet and respectful, no readable text,
+    no people. [Shared ending.]

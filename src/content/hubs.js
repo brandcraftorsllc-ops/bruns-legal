@@ -55,6 +55,12 @@ const criminalDefense = {
       ['Ready for either path', 'Some cases resolve through negotiation and others go to trial. Preparation for both starts at the beginning.'],
     ],
   },
+  faq: [
+    ['What should I do right after an arrest in Baldwin County?', 'Stay calm, keep every piece of paperwork you were given and avoid discussing the case with anyone except a lawyer. Calls from jail are usually recorded, so save the details for a private conversation.'],
+    ['Do I need a lawyer for my first court date?', 'Having a lawyer at the first appearance can help you avoid mistakes, understand any offer and protect options that may disappear later. It is worth calling before that date arrives.'],
+    ['Can you take my case if I live in another state?', 'Yes. Many people charged in Baldwin County are visitors. James can explain what the court expects and which steps may be handled without you traveling back.'],
+    ['How much does a criminal defense consultation cost?', 'The first consultation is free. If you decide to hire the firm, the fee arrangement will be explained clearly before any work begins.'],
+  ],
 };
 
 const familyLaw = {
@@ -100,6 +106,12 @@ const familyLaw = {
       ['Clear options', 'You will understand the difference between settling, mediating and asking a judge to decide.'],
     ],
   },
+  faq: [
+    ['Do we have to go to court to settle a family matter?', 'Many family matters are resolved by agreement, sometimes with the help of a mediator. A judge still reviews and approves the final terms so they can be enforced.'],
+    ['What should I bring to a family law consultation?', 'Bring any court papers you have received, a summary of your income and major assets, and a list of questions. For custody matters, notes about the children’s schedules are helpful.'],
+    ['Can my spouse and I share one lawyer?', 'A lawyer can represent only one side in a divorce or custody case. The other spouse may hire separate counsel or represent themselves.'],
+    ['Will my family matter be kept private?', 'Court filings are often public, but sensitive information can sometimes be limited, and settlement can keep many details out of the courtroom. Discretion is part of every case.'],
+  ],
 };
 
 export default [criminalDefense, familyLaw];

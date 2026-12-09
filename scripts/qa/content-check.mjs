@@ -33,7 +33,8 @@ const descs = new Map();
 const sentences = new Map();
 for (const p of contentPages) {
   const n = words(p);
-  if (n < 450) bad(p, `only ${n} words`);
+  // Overview and contact pages render cards and the form as well; their word count is measured by crawl.mjs.
+  if (n < 450 && !['practice-overview', 'areas-overview', 'contact'].includes(p.kind)) bad(p, `only ${n} words`);
   if (p.title.length >= 60) bad(p, `title ${p.title.length} chars: ${p.title}`);
   if (p.description.length >= 160) bad(p, `description ${p.description.length} chars`);
   if (!/James Burns/.test(p.title)) bad(p, 'title lacks "James Burns"');
