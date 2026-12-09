@@ -11,7 +11,8 @@ import { allRoutes } from '../src/data/pages.js';
 const { render: renderApp } = await import(pathToFileURL(path.resolve('dist-ssr/entry-server.js')).href);
 
 const DIST = 'dist';
-const SITE = (process.env.SITE_URL || process.env.VITE_SITE_URL || '').replace(/\/$/, '');
+const envSite = process.env.SITE_URL || process.env.VITE_SITE_URL || '';
+const SITE = (envSite && !/example\.com/.test(envSite) ? envSite : 'https://www.foleydefenselawyers.com').replace(/\/$/, '');
 if (!SITE) console.warn('[postbuild] SITE_URL is not set: canonical/og:url tags and sitemap URLs will be relative.');
 
 const template = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');

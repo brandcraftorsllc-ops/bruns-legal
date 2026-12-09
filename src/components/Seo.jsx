@@ -3,15 +3,36 @@ import { cities, siteConfig } from '../data/site';
 import { useIsSsr } from '../ssr';
 
 // Per-page metadata. React 19 hoists <title>, <meta> and <link> into <head>.
-export default function Seo({ path, title, description, ogTitle, ogDescription, breadcrumb, noindex = false }) {
+//
+// Inner pages also pass:
+//   crumbs   [{ name, path }, ...]  -> BreadcrumbList with every level
+//   faq      [[question, answer], ...] -> FAQPage
+//   service  { name, description, areaServed? } -> LegalService for that page
+export default function Seo({
+  path,
+  title,
+  description,
+  ogTitle,
+  ogDescription,
+  breadcrumb,
+  crumbs,
+  faq,
+  service,
+  noindex = false,
+}) {
   const isSsr = useIsSsr();
   const url = absoluteUrl(path);
   const image = `${siteUrl()}/images/hero-fairhope-pier-1024.webp`;
   const ogT = ogTitle || title;
   const ogD = ogDescription || description;
 
-  // Structured data uses only facts published on the reference site. The
-  // reference phone/email/address are placeholders, so they are omitted here.
+  const areaServed = [
+    ...cities.map((c) => ({ '@type': 'City', name: `${c.name}, Alabama` })),
+    { '@type': 'AdministrativeArea', name: 'Baldwin County, Alabama' },
+  ];
+
+  // Structured data uses only facts published on the site. The phone, email
+  // and address are still placeholders, so they are deliberately left out.
   const legalService = {
     '@context': 'https://schema.org',
     '@type': 'LegalService',
@@ -20,25 +41,53 @@ export default function Seo({ path, title, description, ogTitle, ogDescription, 
       'Family law and criminal defense representation for Fairhope, Daphne, Gulf Shores, Orange Beach, Foley and the surrounding communities.',
     url: absoluteUrl('/'),
     image,
-    areaServed: [
-      ...cities.map((c) => ({ '@type': 'City', name: `${c.name}, Alabama` })),
-      { '@type': 'AdministrativeArea', name: 'Baldwin County, Alabama' },
-    ],
+    areaServed,
     knowsAbout: ['Divorce', 'Family law', 'Criminal defense', 'DUI defense', 'Drug charges', 'Battery', 'Domestic violence', 'Preliminary hearings'],
   };
 
-  const breadcrumbLd = breadcrumb && {
+  const crumbList = crumbs || (breadcrumb && [{ name: 'Home', path: '/' }, { name: breadcrumb, path }]);
+  const breadcrumbLd = crumbList && {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/') },
-      { '@type': 'ListItem', position: 2, name: breadcrumb, item: url },
-    ],
+    itemListElement: crumbList.map((c, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: c.name,
+      item: absoluteUrl(c.path),
+    })),
   };
 
-  const jsonLd = !noindex && (
-    <script type="application/ld+json" suppressHydrationWarning>{JSON.stringify(path === '/' ? legalService : breadcrumbLd)}</script>
-  );
+  const faqLd = faq?.length && {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map(([q, a]) => ({
+      '@type': 'Question',
+      name: q,
+      acceptedAnswer: { '@type': 'Answer', text: a },
+    })),
+  };
+
+  const serviceLd = service && {
+    '@context': 'https://schema.org',
+    '@type': 'LegalService',
+    name: service.name,
+    description: service.description,
+    url,
+    image,
+    areaServed: service.areaServed
+      ? [{ '@type': 'City', name: service.areaServed }, { '@type': 'AdministrativeArea', name: 'Baldwin County, Alabama' }]
+      : areaServed,
+    provider: {
+      '@type': 'Attorney',
+      name: 'James M. Burns',
+      url: absoluteUrl('/about'),
+    },
+  };
+
+  const blocks = noindex ? [] : path === '/' ? [legalService] : [breadcrumbLd, serviceLd, faqLd].filter(Boolean);
+  const jsonLd = blocks.map((b, i) => (
+    <script key={i} type="application/ld+json" suppressHydrationWarning>{JSON.stringify(b)}</script>
+  ));
 
   // While prerendering, head tags are written by scripts/postbuild.mjs; only the
   // JSON-LD (rendered in place, not hoisted) is part of the server HTML.

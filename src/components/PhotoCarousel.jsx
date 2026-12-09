@@ -3,7 +3,9 @@ import Icon from './Icon';
 import Img from './Img';
 
 // City photo carousel: arrows, dots and touch-swipe (40px threshold), wraps around.
-export default function PhotoCarousel({ photos, city, aspectClass = 'aspect-4-3', className = '', sizes }) {
+// photos: image names, or [name, alt] pairs for descriptive alt text.
+export default function PhotoCarousel({ photos: input, city, aspectClass = 'aspect-4-3', className = '', sizes }) {
+  const photos = input.map((p) => (Array.isArray(p) ? p : [p, null]));
   const [index, setIndex] = useState(0);
   const touchX = useRef(null);
   const count = photos.length;
@@ -32,11 +34,11 @@ export default function PhotoCarousel({ photos, city, aspectClass = 'aspect-4-3'
       }}
     >
       <div className="carousel__track" style={{ transform: `translateX(-${index * 100}%)` }}>
-        {photos.map((photo, i) => (
+        {photos.map(([photo, alt], i) => (
           <div key={photo} className={`carousel__slide ${aspectClass}`} aria-hidden={i !== index}>
             <Img
               name={photo}
-              alt={`${city}, Alabama — photo ${i + 1} of ${count}`}
+              alt={alt || `${city}, Alabama — photo ${i + 1} of ${count}`}
               className="carousel__img"
               sizes={sizes}
               eager={false}
@@ -51,7 +53,7 @@ export default function PhotoCarousel({ photos, city, aspectClass = 'aspect-4-3'
         <Icon name="chevronRight" size={16} />
       </button>
       <div className="carousel__dots">
-        {photos.map((photo, i) => (
+        {photos.map(([photo], i) => (
           <button
             key={photo}
             type="button"

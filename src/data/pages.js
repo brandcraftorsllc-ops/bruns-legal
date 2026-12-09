@@ -1,6 +1,8 @@
-// Route inventory and per-page SEO. Practice-area and location placeholder
-// pages are generated from src/data/navigation.js.
-import { legacyRedirects, locationPages, practicePages } from './navigation.js';
+// Route inventory and per-page SEO. Inner pages come from the content
+// registry (src/content/registry.js), which is built from src/content/*.js
+// and the navigation data in src/data/navigation.js.
+import { contentPages, placeholderPages } from '../content/registry.js';
+import { redirects } from './navigation.js';
 
 export const homeSeo = {
   path: '/',
@@ -20,16 +22,16 @@ export const aboutSeo = {
   breadcrumb: 'About',
 };
 
-// Placeholder pages rendered by ComingSoonPage.
-export const placeholderPages = [...practicePages, ...locationPages];
-
-export { legacyRedirects };
+export { contentPages, placeholderPages };
+export const legacyRedirects = redirects;
+export { redirects };
 
 // Every prerendered route, with whether it belongs in sitemap.xml.
 export const allRoutes = [
   { ...homeSeo, sitemap: true },
   { ...aboutSeo, sitemap: true },
-  ...placeholderPages.map((p) => ({ ...p, sitemap: !p.noindex })),
+  ...contentPages.map((p) => ({ path: p.path, title: p.title, description: p.description, sitemap: true })),
+  ...placeholderPages.map((p) => ({ ...p, sitemap: false })),
 ];
 
 export const allPaths = allRoutes.map((r) => r.path);

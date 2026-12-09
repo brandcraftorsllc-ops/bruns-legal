@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom';
 import GenImage from '../components/GenImage';
-import HashLink from '../components/HashLink';
 import Icon from '../components/Icon';
 import Portrait from '../components/Portrait';
 import Reveal from '../components/Reveal';
@@ -62,10 +61,10 @@ export default function About() {
                 <Icon name="phone" size={16} strokeWidth={1.8} />
                 Call for a Free Consultation
               </a>
-              <HashLink hash="contact" className="btn btn--outline btn--track16">
+              <Link to="/contact" className="btn btn--outline btn--track16">
                 Contact Us
                 <Icon name="arrowRight" size={16} />
-              </HashLink>
+              </Link>
             </div>
           </Reveal>
         </div>
@@ -214,7 +213,7 @@ export default function About() {
                 <Icon name="phone" size={16} strokeWidth={2} />
                 Call {siteConfig.phone}
               </a>
-              <Link to={{ pathname: '/', hash: '#contact' }} className="btn btn--ghost-light">
+              <Link to="/contact" className="btn btn--ghost-light">
                 Request a Free Consultation
                 <Icon name="arrowRight" size={16} strokeWidth={1.8} />
               </Link>

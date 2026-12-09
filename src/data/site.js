@@ -18,7 +18,7 @@ export const practiceAreas = [
     description:
       'Uncontested and contested divorces, with clear guidance on property, support and the decisions that follow.',
     icon: 'heart',
-    to: '/practice-areas/divorce',
+    to: '/practice-areas/family-law/divorce',
     image: 'practice-divorce',
     alt: "A husband and wife at opposite ends of a table with divorce papers and wedding rings between them",
   },
@@ -36,7 +36,7 @@ export const practiceAreas = [
     description:
       'DUI charges, license issues and the traffic stops that lead to them, reviewed line by line.',
     icon: 'car',
-    to: '/practice-areas/dui-defense',
+    to: '/practice-areas/criminal-defense/dui-defense',
     image: 'practice-dui-defense',
     alt: "A police patrol car with its lights on at a nighttime roadside checkpoint on a coastal highway",
   },
@@ -45,7 +45,7 @@ export const practiceAreas = [
     description:
       'Marijuana possession, drug charges and trafficking allegations, defended from the first appearance.',
     icon: 'leaf',
-    to: '/practice-areas/drug-crimes',
+    to: '/practice-areas/criminal-defense/drug-crimes',
     image: 'practice-drug-charges',
     alt: "Handcuffs resting on a stack of legal documents beside a judge's gavel",
   },
@@ -53,7 +53,7 @@ export const practiceAreas = [
     title: 'Battery',
     description: 'Battery and assault charges, including cases that begin with a single phone call.',
     icon: 'shield',
-    to: '/practice-areas/assault',
+    to: '/practice-areas/criminal-defense/assault',
     image: 'practice-battery',
     alt: 'A defense attorney in a suit reviewing a case file at a desk beside a courthouse window',
   },
@@ -62,7 +62,7 @@ export const practiceAreas = [
     description:
       'Domestic violence accusations, protective orders and the consequences that come with them.',
     icon: 'shieldAlert',
-    to: '/practice-areas/domestic-violence',
+    to: '/practice-areas/criminal-defense/domestic-violence',
     image: 'practice-domestic-violence',
     alt: 'A protective-order document and a pen on a desk in soft light',
   },
@@ -70,7 +70,7 @@ export const practiceAreas = [
     title: 'Preliminary Hearings',
     description: 'The first court date in a criminal case, and often the most important one.',
     icon: 'gavel',
-    to: '/practice-areas/preliminary-hearings',
+    to: '/practice-areas/criminal-defense/preliminary-hearings',
     image: 'practice-preliminary-hearings',
     alt: "A courtroom interior with the judge's bench and wooden gallery benches",
     featured: true,

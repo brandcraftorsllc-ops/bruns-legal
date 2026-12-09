@@ -11,6 +11,7 @@ import './styles/components.css';
 import './styles/layout.css';
 import './styles/home.css';
 import './styles/pages.css';
+import './styles/inner.css';
 import App from './App';
 
 // Static SEO tags written by scripts/postbuild.mjs; React renders live ones per route.

@@ -48,7 +48,7 @@ export default function CriminalDefense() {
               </p>
             </div>
             <div className="hearing-card__action">
-              <Link to="/practice-areas/preliminary-hearings" className="btn btn--navy btn--block-mobile">
+              <Link to="/practice-areas/criminal-defense/preliminary-hearings" className="btn btn--navy btn--block-mobile">
                 Ask About Your First Court Date
                 <Icon name="arrowRight" size={16} />
               </Link>

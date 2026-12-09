@@ -1,9 +1,11 @@
 // Absolute site origin used for canonical URLs, Open Graph and JSON-LD.
-// Set VITE_SITE_URL (e.g. https://www.example.com) in production.
+// VITE_SITE_URL overrides it (e.g. for a staging deployment).
+export const PRODUCTION_ORIGIN = 'https://www.foleydefenselawyers.com';
+
 export function siteUrl() {
-  const fromEnv = import.meta.env.VITE_SITE_URL;
-  if (fromEnv) return fromEnv.replace(/\/$/, '');
-  return typeof window !== 'undefined' ? window.location.origin : '';
+  const fromEnv = import.meta.env?.VITE_SITE_URL;
+  if (fromEnv && !/example\.com/.test(fromEnv)) return fromEnv.replace(/\/$/, '');
+  return PRODUCTION_ORIGIN;
 }
 
 export const absoluteUrl = (path) => `${siteUrl()}${path === '/' ? '/' : path}`;

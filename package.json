@@ -11,7 +11,10 @@
     "build": "node scripts/image-versions.mjs && vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/postbuild.mjs",
     "preview": "vite preview",
     "start": "node server/server.js",
-    "placeholders": "node scripts/make-placeholders.mjs"
+    "placeholders": "node scripts/make-placeholders.mjs",
+    "redirects": "node scripts/sync-redirects.mjs",
+    "qa:content": "node scripts/qa/content-check.mjs",
+    "qa:crawl": "node scripts/qa/crawl.mjs"
   },
   "engines": {
     "node": ">=18"

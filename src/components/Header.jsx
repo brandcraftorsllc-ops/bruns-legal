@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import Icon from './Icon';
 import NavItem from './NavItem';
-import HashLink from './HashLink';
 import PracticeDropdown from './PracticeDropdown';
 import { siteConfig } from '../data/site';
 import { mainNav } from '../data/navigation';
@@ -107,9 +106,9 @@ export default function Header() {
                   open={practiceOpen}
                   onToggle={() => setPracticeOpen((v) => !v)}
                   link={
-                    <HashLink hash={item.hash} className="mobile-menu__link" onClick={close}>
+                    <Link to={item.to} className="mobile-menu__link" onClick={close}>
                       {item.label}
-                    </HashLink>
+                    </Link>
                   }
                 >
                   {item.menu.map((top, i) =>

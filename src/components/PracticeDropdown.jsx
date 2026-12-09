@@ -1,9 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import HashLink from './HashLink';
 import Icon from './Icon';
 
-// Desktop "Practice Areas" item: the label scrolls to the homepage section,
+// Desktop "Practice Areas" item: the label opens the Practice Areas page,
 // hovering (or the chevron button / ArrowDown) opens the dropdown. First-level
 // items with children open a flyout to the right.
 //
@@ -155,9 +154,9 @@ export default function PracticeDropdown({ item }) {
       onBlur={onBlur}
     >
       <div className="nav-dropdown__trigger">
-        <HashLink hash={item.hash} className="primary-nav__link" onKeyDown={onToggleKey} onClick={() => close()}>
+        <Link to={item.to} className="primary-nav__link" onKeyDown={onToggleKey} onClick={() => close()}>
           {item.label}
-        </HashLink>
+        </Link>
         <button
           ref={toggleRef}
           type="button"

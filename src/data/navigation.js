@@ -1,5 +1,6 @@
 // Single source of truth for navigation, practice areas, buttons and locations.
-// Used by the header, footer, homepage sections, About page, placeholder routes and the prerender step.
+// Used by the header, footer, homepage sections, About page, the content
+// registry (src/content/registry.js), the prerender step and the servers.
 
 export const slugify = (s) =>
   s
@@ -9,86 +10,17 @@ export const slugify = (s) =>
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
 
-const practicePath = (slug) => `/practice-areas/${slug}`;
-const locationPath = (slug) => `/areas-we-serve/${slug}`;
-
 /* ------------------------------------------------------------------ */
-/* Practice-area pages (placeholder routes)                            */
+/* Route helpers                                                       */
 /* ------------------------------------------------------------------ */
 
-// Pages that replace the original site's inner pages keep that page's
-// heading, intro and SEO title/description (the old URLs redirect here).
-const legacyPracticePages = {
-  'family-law': {
-    title: 'Family Law',
-    intro:
-      'Custody, visitation, child support, modifications and the family law questions that follow a separation. This page is being prepared.',
-    seoTitle: 'Baldwin County Family Law Attorney | James Burns',
-    seoDescription:
-      'Family law representation in Fairhope, Daphne, Gulf Shores and Orange Beach, Alabama — custody, support, property division and modifications.',
-    legacyPath: '/family-law',
-  },
-  divorce: {
-    title: 'Divorce',
-    intro:
-      'Contested and uncontested divorce, property and asset division, support and the decisions that follow — with careful, discreet representation. This page is being prepared.',
-    seoTitle: 'Fairhope Divorce Attorney | James Burns',
-    seoDescription:
-      'Divorce representation in Fairhope and Daphne, Alabama, including careful, discreet handling of complex and high-value divorces.',
-    legacyPath: '/divorce',
-  },
-  'criminal-defense': {
-    title: 'Criminal Defense',
-    intro:
-      'DUI charges, marijuana possession, drug charges and trafficking, battery, domestic violence and preliminary hearings. This page is being prepared.',
-    seoTitle: 'Baldwin County Criminal Defense Attorney | James Burns',
-    seoDescription:
-      'Criminal defense in Baldwin County, Alabama — DUI, drug charges, battery, domestic violence and preliminary hearings, defended from the first court date.',
-    legacyPath: '/criminal-defense',
-  },
-  'dui-defense': {
-    title: 'DUI Defense',
-    intro:
-      'DUI charges, license issues and the stops that lead to them — reviewed line by line. This page is being prepared.',
-    seoTitle: 'Baldwin County DUI Lawyer | James Burns',
-    seoDescription:
-      'DUI defense for residents and visitors in Baldwin County, Alabama, including the traffic stops that lead to charges on Highway 59 and the coast.',
-    legacyPath: '/dui-defense',
-  },
-  'drug-crimes': {
-    title: 'Drug Crimes',
-    intro:
-      'Simple marijuana possession, drug charges and trafficking allegations, defended from the first appearance. This page is being prepared.',
-    seoTitle: 'Foley Drug Charges Lawyer | James Burns',
-    seoDescription:
-      'Defense for marijuana possession, drug charges and trafficking allegations in Foley, Robertsdale, Loxley, Summerdale and across Baldwin County, Alabama.',
-    legacyPath: '/drug-charges',
-  },
-  'domestic-violence': {
-    title: 'Domestic Violence',
-    intro:
-      'Battery and assault charges, domestic violence accusations and protective orders. This page is being prepared.',
-    seoTitle: 'Battery & Domestic Violence Defense | Baldwin County',
-    seoDescription:
-      'Defense for battery and domestic violence charges in Baldwin County, Alabama — including protective orders and the consequences that follow.',
-    legacyPath: '/battery-domestic-violence',
-  },
-  'preliminary-hearings': {
-    title: 'Preliminary Hearings',
-    intro:
-      "A preliminary hearing is often the first real look at the State's case — where probable cause is tested and where weaknesses surface. This page is being prepared.",
-    seoTitle: 'Preliminary Hearing Attorney in Alabama | James Burns',
-    seoDescription:
-      'Why the first court date matters in a criminal case. Preliminary hearing representation in Baldwin County, Alabama, from James Burns.',
-    legacyPath: '/preliminary-hearings',
-  },
-};
+export const PRACTICE_ROOT = '/practice-areas';
+export const AREAS_ROOT = '/areas-we-serve';
 
-// label shown in menus -> page title (when they differ)
-const titleOverrides = {
-  assault: 'Assault & Battery',
-  'paternity-law': 'Paternity',
-};
+export const cdPath = (slug) => `${PRACTICE_ROOT}/criminal-defense/${slug}`;
+export const flPath = (slug) => `${PRACTICE_ROOT}/family-law/${slug}`;
+export const practicePath = (slug) => `${PRACTICE_ROOT}/${slug}`;
+export const locationPath = (slug) => `${AREAS_ROOT}/${slug}`;
 
 /* ------------------------------------------------------------------ */
 /* Practice Areas dropdown                                             */
@@ -135,13 +67,21 @@ const familyLawLabels = [
   'Divorce Modifications',
   'Paternity Law',
   'Property Division',
-  // 'Military Divorce',  // Removed at the client's request. Uncomment to add it back.
+  // 'Military Divorce',  // Removed at the client's request. Do not add it back.
 ];
 
-const toItem = (label, group) => ({ label, to: practicePath(slugify(label)), group });
-
-export const criminalDefenseItems = criminalDefenseLabels.map((l) => toItem(l, 'Criminal Defense'));
-export const familyLawItems = familyLawLabels.map((l) => toItem(l, 'Family Law'));
+export const criminalDefenseItems = criminalDefenseLabels.map((label) => ({
+  label,
+  slug: slugify(label),
+  to: cdPath(slugify(label)),
+  group: 'criminal-defense',
+}));
+export const familyLawItems = familyLawLabels.map((label) => ({
+  label,
+  slug: slugify(label),
+  to: flPath(slugify(label)),
+  group: 'family-law',
+}));
 
 // First level of the Practice Areas dropdown.
 export const practiceMenu = [
@@ -158,39 +98,40 @@ export const practiceMenu = [
 export const mainNav = [
   { label: 'Home', to: '/', scrollTop: true },
   { label: 'About', to: '/about' },
-  { label: 'Practice Areas', hash: 'practice-areas', menu: practiceMenu },
-  { label: 'Areas We Serve', hash: 'areas-we-serve' },
-  { label: 'Contact', hash: 'contact' },
+  { label: 'Practice Areas', to: PRACTICE_ROOT, menu: practiceMenu },
+  { label: 'Areas We Serve', to: AREAS_ROOT },
+  { label: 'Contact', to: '/contact' },
 ];
 
 /* ------------------------------------------------------------------ */
-/* Homepage button grids                                               */
+/* Homepage button grids (overlapping buttons share one page)          */
 /* ------------------------------------------------------------------ */
 
-const btn = (label, slug) => ({ label, to: practicePath(slug) });
+const cd = (label, slug) => ({ label, to: cdPath(slug) });
+const fl = (label, slug) => ({ label, to: flPath(slug) });
 
 export const familyLawButtons = [
-  btn('Alimony', 'alimony'),
-  btn('Child Custody', 'child-custody'),
-  btn('Child Relocation', 'child-relocation'),
-  btn('Child Support', 'child-support'),
-  btn('Divorce', 'divorce'),
-  btn('Divorce Modifications', 'divorce-modifications'),
-  btn('High Asset Divorce', 'high-asset-divorce'),
-  btn('Paternity', 'paternity-law'),
-  btn('Property Division', 'property-division'),
+  fl('Alimony', 'alimony'),
+  fl('Child Custody', 'child-custody'),
+  fl('Child Relocation', 'child-relocation'),
+  fl('Child Support', 'child-support'),
+  fl('Divorce', 'divorce'),
+  fl('Divorce Modifications', 'divorce-modifications'),
+  fl('High Asset Divorce', 'fairhope-al-high-asset-divorce-lawyer'),
+  fl('Paternity', 'paternity-law'),
+  fl('Property Division', 'property-division'),
 ];
 
 export const criminalDefenseButtons = [
-  btn('DUI Defense', 'dui-defense'),
-  btn('Drug Crimes', 'drug-crimes'),
-  btn('Drug Trafficking', 'drug-trafficking'),
-  btn('Assault & Battery', 'assault'),
-  btn('Domestic Violence', 'domestic-violence'),
-  btn('Preliminary Hearings', 'preliminary-hearings'),
-  btn('Probation Violations', 'probation-violations'),
-  btn('Expungement', 'expungement'),
-  btn('Theft', 'theft-crimes'),
+  cd('DUI Defense', 'dui-defense'),
+  cd('Drug Crimes', 'drug-crimes'),
+  cd('Drug Trafficking', 'drug-trafficking'),
+  cd('Assault & Battery', 'assault'),
+  cd('Domestic Violence', 'domestic-violence'),
+  cd('Preliminary Hearings', 'preliminary-hearings'),
+  cd('Probation Violations', 'probation-violations'),
+  cd('Expungement', 'expungement'),
+  cd('Theft', 'theft-crimes'),
 ];
 
 // About page "How can we help" groups.
@@ -198,24 +139,24 @@ export const aboutHelpGroups = [
   {
     title: 'Family Law',
     links: [
-      btn('Divorce', 'divorce'),
-      btn('Child Custody', 'child-custody'),
-      btn('Child Support', 'child-support'),
-      btn('Alimony', 'alimony'),
-      btn('Property Division', 'property-division'),
-      btn('High Asset Divorce', 'high-asset-divorce'),
+      fl('Divorce', 'divorce'),
+      fl('Child Custody', 'child-custody'),
+      fl('Child Support', 'child-support'),
+      fl('Alimony', 'alimony'),
+      fl('Property Division', 'property-division'),
+      fl('High Asset Divorce', 'fairhope-al-high-asset-divorce-lawyer'),
     ],
   },
   {
     title: 'Criminal Defense',
     links: [
-      btn('DUI Defense', 'dui-defense'),
-      btn('Drug Crimes', 'drug-crimes'),
-      btn('Drug Trafficking', 'drug-trafficking'),
-      btn('Assault & Battery', 'assault'),
-      btn('Domestic Violence', 'domestic-violence'),
-      btn('Preliminary Hearings', 'preliminary-hearings'),
-      btn('Expungement', 'expungement'),
+      cd('DUI Defense', 'dui-defense'),
+      cd('Drug Crimes', 'drug-crimes'),
+      cd('Drug Trafficking', 'drug-trafficking'),
+      cd('Assault & Battery', 'assault'),
+      cd('Domestic Violence', 'domestic-violence'),
+      cd('Preliminary Hearings', 'preliminary-hearings'),
+      cd('Expungement', 'expungement'),
     ],
   },
 ];
@@ -234,59 +175,36 @@ export const locations = [
   'Robertsdale',
   'Loxley',
   'Alberta',
-].map((name) => ({ name, to: locationPath(slugify(name)) }));
+].map((name) => ({ name, slug: slugify(name), to: locationPath(slugify(name)) }));
 
 // Footer "Practice Areas" column.
-export const footerPracticeLinks = practiceMenu.map(({ label, to }) => ({ label, to }));
+export const footerPracticeLinks = [
+  ...practiceMenu.map(({ label, to }) => ({ label, to })),
+];
 
 /* ------------------------------------------------------------------ */
-/* Placeholder page registry (drives routes, prerendering and sitemap) */
+/* Redirects: old URLs -> real pages                                   */
+/* (vercel.json, Express and <Navigate> in the app all use this list)  */
 /* ------------------------------------------------------------------ */
 
-function collectPracticePages() {
-  const pages = new Map();
-  const add = (label, to) => {
-    const slug = to.split('/').pop();
-    if (pages.has(slug)) return;
-    const legacy = legacyPracticePages[slug];
-    const title = legacy?.title || titleOverrides[slug] || label;
-    pages.set(slug, {
-      path: to,
-      heading: title,
-      intro:
-        legacy?.intro ||
-        'James M. Burns, Attorney at Law, Baldwin County, Alabama. Full details for this practice area will be published here.',
-      title: legacy?.seoTitle || `${title} | James M. Burns, Attorney at Law`,
-      description:
-        legacy?.seoDescription ||
-        `${title} — James M. Burns, Attorney at Law, serving Baldwin County, Alabama. Call for a free consultation.`,
-      // New placeholder pages stay out of search results until they have real content.
-      noindex: !legacy,
-      legacyPath: legacy?.legacyPath,
-      breadcrumb: title,
-    });
-  };
-  practiceMenu.forEach((item) => {
-    add(item.label, item.to);
-    item.children?.forEach((c) => add(c.label, c.to));
-  });
-  [...familyLawButtons, ...criminalDefenseButtons].forEach((b) => add(b.label, b.to));
-  return [...pages.values()];
-}
+// URLs from the original site.
+const originalSite = [
+  ['/criminal-defense', practicePath('criminal-defense')],
+  ['/battery-domestic-violence', cdPath('domestic-violence')],
+  ['/drug-charges', cdPath('drug-crimes')],
+  ['/dui-defense', cdPath('dui-defense')],
+  ['/preliminary-hearings', cdPath('preliminary-hearings')],
+  ['/family-law', practicePath('family-law')],
+  ['/divorce', flPath('divorce')],
+];
 
-export const practicePages = collectPracticePages();
+// Flat placeholder URLs used before the inner pages were built
+// (/practice-areas/<slug>) now live under their practice-area hub.
+const flatPlaceholders = [
+  ...[...criminalDefenseItems, ...familyLawItems].map((i) => [practicePath(i.slug), i.to]),
+  [practicePath('high-asset-divorce'), flPath('fairhope-al-high-asset-divorce-lawyer')],
+];
 
-export const locationPages = locations.map(({ name, to }) => ({
-  path: to,
-  heading: `${name}, Alabama`,
-  intro: `Family law and criminal defense for clients in ${name} and across Baldwin County. This page is being prepared.`,
-  title: `${name}, AL Attorney | James M. Burns, Attorney at Law`,
-  description: `James M. Burns, Attorney at Law, represents clients in ${name}, Alabama and throughout Baldwin County. Call for a free consultation.`,
-  noindex: true,
-  breadcrumb: name,
-}));
-
-// Old URLs from the original site -> new placeholder routes (301 on Vercel/Express, <Navigate> in the app).
-export const legacyRedirects = practicePages
-  .filter((p) => p.legacyPath)
-  .map((p) => ({ from: p.legacyPath, to: p.path }));
+export const redirects = [...originalSite, ...flatPlaceholders].map(([from, to]) => ({ from, to }));
+// Back-compat name used by older code.
+export const legacyRedirects = redirects;

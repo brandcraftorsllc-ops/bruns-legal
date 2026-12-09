@@ -13,22 +13,22 @@
     },
     {
       "source": "/battery-domestic-violence",
-      "destination": "/practice-areas/domestic-violence",
+      "destination": "/practice-areas/criminal-defense/domestic-violence",
       "permanent": true
     },
     {
       "source": "/drug-charges",
-      "destination": "/practice-areas/drug-crimes",
+      "destination": "/practice-areas/criminal-defense/drug-crimes",
       "permanent": true
     },
     {
       "source": "/dui-defense",
-      "destination": "/practice-areas/dui-defense",
+      "destination": "/practice-areas/criminal-defense/dui-defense",
       "permanent": true
     },
     {
       "source": "/preliminary-hearings",
-      "destination": "/practice-areas/preliminary-hearings",
+      "destination": "/practice-areas/criminal-defense/preliminary-hearings",
       "permanent": true
     },
     {
@@ -38,7 +38,197 @@
     },
     {
       "source": "/divorce",
-      "destination": "/practice-areas/divorce",
+      "destination": "/practice-areas/family-law/divorce",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/fairhope-al-criminal-defense-lawyer",
+      "destination": "/practice-areas/criminal-defense/fairhope-al-criminal-defense-lawyer",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/daphne-al-criminal-defense-lawyer",
+      "destination": "/practice-areas/criminal-defense/daphne-al-criminal-defense-lawyer",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/gulf-shores-al-dui-defense-attorney",
+      "destination": "/practice-areas/criminal-defense/gulf-shores-al-dui-defense-attorney",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/orange-beach-al-dui-defense-attorney",
+      "destination": "/practice-areas/criminal-defense/orange-beach-al-dui-defense-attorney",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/foley-al-drug-crimes-lawyer",
+      "destination": "/practice-areas/criminal-defense/foley-al-drug-crimes-lawyer",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/foley-al-dui-defense-lawyer",
+      "destination": "/practice-areas/criminal-defense/foley-al-dui-defense-lawyer",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/summerdale-al-dui-defense-attorney",
+      "destination": "/practice-areas/criminal-defense/summerdale-al-dui-defense-attorney",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/robertsdale-al-drug-crimes-lawyer",
+      "destination": "/practice-areas/criminal-defense/robertsdale-al-drug-crimes-lawyer",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/loxley-al-dui-defense-attorney",
+      "destination": "/practice-areas/criminal-defense/loxley-al-dui-defense-attorney",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/baldwin-county-misdemeanor-defense-lawyer",
+      "destination": "/practice-areas/criminal-defense/baldwin-county-misdemeanor-defense-lawyer",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/baldwin-county-felony-defense-lawyer",
+      "destination": "/practice-areas/criminal-defense/baldwin-county-felony-defense-lawyer",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/baldwin-county-drug-trafficking-lawyer",
+      "destination": "/practice-areas/criminal-defense/baldwin-county-drug-trafficking-lawyer",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/alabama-expungement-lawyer-record-clearing",
+      "destination": "/practice-areas/criminal-defense/alabama-expungement-lawyer-record-clearing",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/criminal-defense-lawyer-in-south-baldwin-county-alabama",
+      "destination": "/practice-areas/criminal-defense/criminal-defense-lawyer-in-south-baldwin-county-alabama",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/arson",
+      "destination": "/practice-areas/criminal-defense/arson",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/assault",
+      "destination": "/practice-areas/criminal-defense/assault",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/domestic-violence",
+      "destination": "/practice-areas/criminal-defense/domestic-violence",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/drug-crimes",
+      "destination": "/practice-areas/criminal-defense/drug-crimes",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/drug-trafficking",
+      "destination": "/practice-areas/criminal-defense/drug-trafficking",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/dui-defense",
+      "destination": "/practice-areas/criminal-defense/dui-defense",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/expungement",
+      "destination": "/practice-areas/criminal-defense/expungement",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/gun-crimes",
+      "destination": "/practice-areas/criminal-defense/gun-crimes",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/minor-in-possession",
+      "destination": "/practice-areas/criminal-defense/minor-in-possession",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/preliminary-hearings",
+      "destination": "/practice-areas/criminal-defense/preliminary-hearings",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/probation-violations",
+      "destination": "/practice-areas/criminal-defense/probation-violations",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/sex-crimes",
+      "destination": "/practice-areas/criminal-defense/sex-crimes",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/theft-crimes",
+      "destination": "/practice-areas/criminal-defense/theft-crimes",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/fairhope-al-high-asset-divorce-lawyer",
+      "destination": "/practice-areas/family-law/fairhope-al-high-asset-divorce-lawyer",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/daphne-al-child-custody-lawyer",
+      "destination": "/practice-areas/family-law/daphne-al-child-custody-lawyer",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/alimony",
+      "destination": "/practice-areas/family-law/alimony",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/child-custody",
+      "destination": "/practice-areas/family-law/child-custody",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/child-relocation",
+      "destination": "/practice-areas/family-law/child-relocation",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/child-support",
+      "destination": "/practice-areas/family-law/child-support",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/divorce",
+      "destination": "/practice-areas/family-law/divorce",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/divorce-modifications",
+      "destination": "/practice-areas/family-law/divorce-modifications",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/paternity-law",
+      "destination": "/practice-areas/family-law/paternity-law",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/property-division",
+      "destination": "/practice-areas/family-law/property-division",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas/high-asset-divorce",
+      "destination": "/practice-areas/family-law/fairhope-al-high-asset-divorce-lawyer",
       "permanent": true
     }
   ],

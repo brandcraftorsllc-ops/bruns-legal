@@ -3,7 +3,7 @@ import NavItem from './NavItem';
 import { siteConfig } from '../data/site';
 import { footerPracticeLinks, locations, mainNav } from '../data/navigation';
 
-const exploreLinks = mainNav.filter((item) => !item.menu);
+const exploreLinks = mainNav;
 
 export default function Footer() {
   return (
